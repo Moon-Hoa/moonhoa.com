@@ -25,5 +25,7 @@ Uninterrupted sun for 354 hours, then none for 354 hours. **Open, in a sense.**
 ### Document Processing Centre
 All LRA forms and one (1) pamphlet rack. **Office hours posted on the door, last updated 1975.**
 
+Residents who would rather not test the door may [obtain a Certificate of Residency](/certificate/) without it.
+
 ### Earth Communication Array
 Round-trip delay of 2.6 seconds. Emotional context arrives later. **Under maintenance.**

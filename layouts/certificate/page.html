@@ -1,0 +1,48 @@
+{{ define "main" }}
+<section class="no-print">
+  <p class="eyebrow">Supplement to Form LRA-042-A</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede" id="cert-intro">Residency is automatic. Paperwork confirming it is a courtesy.</p>
+  <p class="meta">Nothing you type here is stored or sent anywhere by this page. A share link carries your entries in its address, so they travel wherever the link does.</p>
+</section>
+<div class="letter-layout">
+  <form class="card no-print" id="cert-form">
+    <div><label for="resident">Name of resident</label><input id="resident" name="resident" maxlength="40" autocomplete="off" placeholder="e.g. Dave"></div>
+    <div><label for="crater">Crater of residence</label><select id="crater" name="crater">
+      {{- range hugo.Data.craters }}<option>{{ . }}</option>{{ end }}</select></div>
+    <div><label for="class">Class of residency</label><select id="class" name="class"><option value="full">Full Resident</option><option value="share">Crater-Share</option><option value="sub">Sub-tenant (temporary, since before anyone can remember)</option><option value="review">Under Review</option></select></div>
+    <div><label for="dust">Declared dust position</label><select id="dust" name="dust"><option value="contained">Contained</option><option value="largely">Largely contained</option><option value="arrived">It arrived like that</option></select></div>
+    <button class="btn" type="button" id="cert-image">Download as Image</button>
+    <button class="btn ghost" type="button" onclick="window.print()">Print</button>
+    <button class="btn ghost" type="button" id="cert-share">Share Link</button>
+  </form>
+  <article class="card certificate" id="certificate" aria-live="polite">
+    {{ partial "seal.html" . }}
+    <p class="eyebrow">Moon Homeowners Association</p>
+    <h2>Certificate of Residency</h2>
+    <p><em>This is to certify, subject to review, that</em></p>
+    <p class="cert-name" id="c-name"></p>
+    <p id="c-address"></p>
+    <p><strong id="c-class"></strong></p>
+    <dl class="cert-fields">
+      <div><dt>Registration number</dt><dd id="c-number"></dd></div>
+      <div><dt>Date of issue</dt><dd id="c-date"></dd></div>
+      <div><dt>Assessed albedo (§3.1)</dt><dd id="c-albedo"></dd></div>
+      <div><dt>Annual dues (§6.1.1)</dt><dd id="c-dues"></dd></div>
+      <div><dt>Dust declaration (§3.2)</dt><dd id="c-dust"></dd></div>
+      <div><dt>Oath ceremony (§2.3.1)</dt><dd>Not yet scheduled</dd></div>
+    </dl>
+    <p><em>“I acknowledge that my dust is my responsibility, and that Earth can see me.”</em></p>
+    <p class="cert-terms" id="c-terms"></p>
+    <div class="signatures">
+      <p><span><em>E. B. Holloway-Crater</em></span>Eugenia B. Holloway-Crater<br>Chairperson</p>
+      <p><span></span>Keeper of the Dust Drift Ledger:<br>[Position Vacant — Intent Endorsed]</p>
+    </div>
+    <p class="cert-parody">PARODY. Not a real document of residency, identity or title. moonhoa.com</p>
+  </article>
+</div>
+{{ end }}
+{{ define "scripts" }}
+{{- $js := resources.Get "js/certificate.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}

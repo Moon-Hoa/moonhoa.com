@@ -85,3 +85,20 @@ nav{order:3;width:100%;justify-content:space-between;flex-wrap:nowrap;gap:8px}
 }
 @media (max-width:360px){.brand small{display:none}.brand strong{font-size:.9rem}}
 @media print{.reminder,.site-header,.site-footer,.no-print,details.toc{display:none!important}body{background:#fff;font-size:10.5pt}main{padding:0}.narrow{max-width:none}.prose h2,.prose h3,.prose h4{break-after:avoid}.letter{border:0}}
+
+/* ---- Certificate of Residency (/certificate/) ---- */
+.lede+.meta{margin-top:14px}
+.certificate{position:relative;isolation:isolate;overflow:hidden;border:4px double var(--green);border-radius:4px;padding:32px;text-align:center;font-family:var(--serif);font-size:.95rem;overflow-wrap:anywhere}
+.certificate::before{content:"PARODY";position:absolute;inset:0;z-index:-1;display:flex;align-items:center;justify-content:center;font:700 clamp(4.5rem,13vw,9rem) var(--sans);color:var(--red);opacity:.07;transform:rotate(-28deg);pointer-events:none}
+.certificate>*+*{margin-top:10px}
+.certificate>svg{width:72px;height:72px}
+.certificate .eyebrow{margin-bottom:0}
+.cert-name{font-size:2.1rem;font-weight:700;line-height:1.2;color:var(--green)}
+.cert-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;border-block:1px solid var(--green);padding:14px 0}
+.cert-fields dt{font:700 .65rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cert-terms{font-size:.82rem;color:var(--muted)}
+.signatures{display:grid;grid-template-columns:1fr 1fr;gap:16px 32px;align-items:start;font-size:.78rem;line-height:1.45}
+.signatures span{display:block;height:2.6em;border-bottom:1px solid var(--ink);margin-bottom:4px;font-size:1.25rem;line-height:2.4;color:var(--green);white-space:nowrap}
+.certificate .cert-parody{font:700 .72rem/1.5 var(--sans);color:var(--red)}
+@media screen and (max-width:520px){.certificate{padding:24px 16px}.cert-fields,.signatures{grid-template-columns:1fr}.cert-name{font-size:1.7rem}}
+@media print{.letter-layout{display:block;margin:0}.certificate{break-inside:avoid;padding:20px 28px;font-size:10.5pt}.certificate>*+*{margin-top:7px}.certificate>svg{width:60px;height:60px}.cert-fields{grid-template-columns:repeat(3,auto);justify-content:space-between;padding:10px 0}}
