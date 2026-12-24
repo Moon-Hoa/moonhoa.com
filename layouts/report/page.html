@@ -4,14 +4,15 @@
     <p class="eyebrow">Form LRA-COMP-1 · Statement of Neighbourly Concern</p>
     <h1>{{ .Title }}</h1>
     <p class="lede">You have seen something. The Board would like to have seen it first, but will accept a statement.</p>
-    <div class="actions"><a class="btn big" href="{{ .Params.form }}">File a Concern</a></div>
+    <div class="actions"><a class="btn big" href="{{ .Params.form }}" data-prefill>File a Concern</a></div>
     <p class="cta-note">Seven questions, three of them compulsory. No account or email address needed. Use nicknames only.</p>
   </div>
   <aside class="card">
     <h2>What have they done?</h2>
     <ul class="ticks">
-      {{- range slice "Let their dust drift" "Howled out of hours" "Sighed expressively" "Inflated a Martian" "Landed late" "Had a general attitude" }}
-      <li><a href="{{ $.Params.form }}">{{ . }}</a></li>
+      {{- /* The second value must match an option on the Tally form exactly, or the form opens with nothing chosen. */}}
+      {{- range slice (slice "Let their dust drift" "Dust drift") (slice "Howled out of hours" "Howling") (slice "Sighed expressively" "Expressive sighing") (slice "Inflated a Martian" "Inflatable Martian") (slice "Landed late" "Late landing") (slice "Had a general attitude" "General attitude problem") }}
+      <li><a href="{{ $.Params.form }}?violation={{ index . 1 }}">{{ index . 0 }}</a></li>
       {{- end }}
     </ul>
     <p class="cta-note">“Other” is also accepted, and is read first.</p>

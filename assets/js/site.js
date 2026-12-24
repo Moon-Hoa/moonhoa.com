@@ -16,6 +16,12 @@
     el.textContent = Math.max(0, Math.floor((Date.now() - Date.parse(el.dataset.daysSince)) / 864e5));
   });
 
+  // /report/?violation=Howling opens the Tally form with that violation chosen.
+  const violation = new URLSearchParams(location.search).get('violation');
+  if (violation) document.querySelectorAll('a[data-prefill]').forEach((a) => {
+    a.search = new URLSearchParams({ violation });
+  });
+
   document.querySelectorAll('[data-share]').forEach((btn) => btn.addEventListener('click', async () => {
     const url = btn.dataset.share;
     try {
