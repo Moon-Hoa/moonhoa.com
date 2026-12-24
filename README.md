@@ -18,6 +18,9 @@ hugo --minify && python3 scripts/check_site.py public
 | Publish a notice | add a file to `content/notices/` (`urgent: true` pins it to the home page; `pinUntil: YYYY-MM-DD` unpins it on that date) |
 | Rules, community, board pages | `content/*.md` |
 | Letter generator violations | `data/violations.yaml` (each gets a `/served/<id>/` share page and preview image at build time) |
+| Share buttons | `assets/js/share.js`, `layouts/_partials/share.html` (letter, certificate and dues pages) |
+| Link preview images | `ogImage:` in front matter picks `static/og/<name>.png`; source is `scripts/og-cards.html` |
+| Notice for a later day | give it a future `date`; the nightly rebuild publishes it |
 | Look and feel | `assets/css/main.css`, `layouts/` |
 | Charter | `content/charter.md`, then regenerate `static/lunar-residential-charter.pdf` by printing `/charter/` to PDF |
 

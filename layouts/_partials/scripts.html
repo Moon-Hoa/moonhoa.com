@@ -1,0 +1,3 @@
+{{- range . }}{{ $js := resources.Get (printf "js/%s.js" .) | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{- end }}

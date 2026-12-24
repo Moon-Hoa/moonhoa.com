@@ -17,6 +17,7 @@
     if (el.tagName === 'INPUT') el.value = value.slice(0, el.maxLength);
     else if ([...el.options].some((o) => o.value === value)) el.value = value;
   }
+  if (params.has('to')) document.querySelector('.letter-layout').classList.add('served');
   if (params.has('to')) $('letter-intro').textContent = 'You have been served. You may read it below, or issue one of your own.';
 
   let letter;
@@ -45,23 +46,8 @@
     return `${location.origin}/served/${v}/#${new URLSearchParams(rest)}`;
   };
 
-  form.addEventListener('input', render);
-  form.addEventListener('submit', (e) => e.preventDefault());
-
-  $('letter-share').addEventListener('click', async (e) => {
-    const url = link();
-    try {
-      if (navigator.share) { await navigator.share({ title: 'You have been served by the Moon HOA', url }); return; }
-      await navigator.clipboard.writeText(url);
-      e.target.textContent = 'Link Copied — Now Send It';
-    } catch (err) {
-      if (err.name !== 'AbortError') prompt('Copy this link:', url);
-    }
-  });
-
   // 1080x1350 portrait, sized for social posts.
-  $('letter-image').addEventListener('click', async () => {
-    await document.fonts.ready;
+  const draw = () => {
     const c = Object.assign(document.createElement('canvas'), { width: 1080, height: 1350 });
     const x = c.getContext('2d');
     const serif = "'Libre Caslon Text', Georgia, serif";
@@ -88,9 +74,15 @@
     wrap('The Board', 32);
     x.fillStyle = '#59636d'; x.font = `24px ${serif}`;
     x.fillText('PARODY. Not a real legal notice.  moonhoa.com/letter', 80, 1300);
-    const a = Object.assign(document.createElement('a'), { download: 'moon-hoa-letter.png', href: c.toDataURL('image/png') });
-    a.click();
-  });
+    return c;
+  };
 
+  const update = window.moonShare({
+    text: () => 'You have been served by the Moon Homeowners Association.',
+    link, draw, file: 'moon-hoa-letter.png',
+  });
+  form.addEventListener('input', () => { render(); update(); });
+  form.addEventListener('submit', (e) => e.preventDefault());
   render();
+  update();
 })();

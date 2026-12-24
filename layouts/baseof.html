@@ -7,7 +7,7 @@
   {{- $desc := .Description | default site.Params.description }}
   <title>{{ $title }}</title>
   <meta name="description" content="{{ $desc }}">
-  {{- if .Params.violation }}
+  {{- if or .Params.violation (eq .Kind "404") }}
   <meta name="robots" content="noindex">
   {{- else }}
   {{- /* Violation pages omit these: some apps follow them and drop the recipient from the link. */}}
@@ -17,12 +17,21 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ cond .IsHome site.Title .Title }}">
   <meta property="og:description" content="{{ $desc }}">
-  <meta property="og:image" content="{{ partial "og-image.html" . }}">
+  <meta property="og:site_name" content="Moon Homeowners Association">
+  {{- $image := partial "og-image.html" . }}
+  {{- $alt := print (cond .IsHome site.Title .Title) ". " $desc }}
+  <meta property="og:image" content="{{ $image }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ $alt }}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ cond .IsHome site.Title .Title }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $image }}">
+  <meta name="twitter:image:alt" content="{{ $alt }}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
   {{- $css := resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>

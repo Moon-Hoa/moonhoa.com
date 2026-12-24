@@ -1,5 +1,6 @@
 {{- /* Social preview URL. Violation pages get the name and fine drawn onto a base image at build time. */ -}}
 {{- $url := "og.png" | absURL -}}
+{{- with .Params.ogImage }}{{ $url = printf "og/%s.png" . | absURL }}{{ end -}}
 {{- with .Params.violation -}}
   {{- range where hugo.Data.violations "id" . -}}
     {{- $font := resources.Get "fonts/LibreCaslonText.ttf" -}}

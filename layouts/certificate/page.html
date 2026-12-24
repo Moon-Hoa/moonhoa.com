@@ -12,11 +12,9 @@
       {{- range hugo.Data.craters }}<option>{{ . }}</option>{{ end }}</select></div>
     <div><label for="class">Class of residency</label><select id="class" name="class"><option value="full">Full Resident</option><option value="share">Crater-Share</option><option value="sub">Sub-tenant (temporary, since before anyone can remember)</option><option value="review">Under Review</option></select></div>
     <div><label for="dust">Declared dust position</label><select id="dust" name="dust"><option value="contained">Contained</option><option value="largely">Largely contained</option><option value="arrived">It arrived like that</option></select></div>
-    <button class="btn" type="button" id="cert-image">Download as Image</button>
-    <button class="btn ghost" type="button" onclick="window.print()">Print</button>
-    <button class="btn ghost" type="button" id="cert-share">Share Link</button>
+    {{ partial "share.html" "Send This Certificate" }}
   </form>
-  <article class="card certificate" id="certificate" aria-live="polite">
+  <article class="card certificate" id="certificate">
     {{ partial "seal.html" . }}
     <p class="eyebrow">Moon Homeowners Association</p>
     <h2>Certificate of Residency</h2>
@@ -43,6 +41,5 @@
 </div>
 {{ end }}
 {{ define "scripts" }}
-{{- $js := resources.Get "js/certificate.js" | minify | fingerprint }}
-<script src="{{ $js.RelPermalink }}" defer></script>
+{{ partial "scripts.html" (slice "share" "certificate") }}
 {{ end }}

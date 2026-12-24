@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- Source of static/og/*.png, the link previews for the generator pages. To regenerate, screenshot
+     og-cards.html?card=letter (and certificate, dues) at 1200x630 and save as static/og/<card>.png. -->
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Caslon;src:url(../assets/fonts/LibreCaslonText.ttf);font-weight:400 700}
+body{margin:0;width:1200px;height:630px;position:relative;overflow:hidden;background:#f5f3ee;color:#17212b;font-family:'Public Sans',sans-serif}
+.bar{height:16px;background:#1f4d3a}
+header{display:flex;align-items:center;gap:24px;padding:30px 80px 0}
+svg{width:92px;height:92px}
+.name{font:700 36px Caslon;color:#1f4d3a}
+.office{font-size:18px;letter-spacing:.16em;text-transform:uppercase;color:#59636d;margin-top:6px}
+.stamp{position:absolute;right:80px;top:66px;border:4px solid #a93220;border-radius:6px;padding:8px 16px;color:#a93220;font-size:22px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transform:rotate(-3deg)}
+h1{margin:44px 80px 0;font:700 80px/1.15 Caslon}
+p{margin:24px 80px 0;font:400 36px/1.4 Caslon;color:#59636d}
+.foot{position:absolute;left:80px;bottom:30px;font-size:22px;font-weight:700;color:#a93220}
+</style>
+<div class="bar"></div>
+<header><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#1f4d3a"/><circle cx="32" cy="32" r="27" fill="none" stroke="#f5f3ee" stroke-width="1.2"/><path d="M38 12a20 20 0 1 0 0 40a16.5 20 0 1 1 0-40z" fill="#f4d865"/><g stroke="#f5f3ee" stroke-width="2.4" stroke-linecap="round"><path d="M22 20L40 40M46 20L28 40"/></g><g fill="#f5f3ee"><path d="M38 41l5-4 6 9-7 5z"/><path d="M30 41l-5-4-6 9 7 5z"/></g></svg>
+<div><div class="name">Moon Homeowners Association</div><div class="office" id="office"></div></div></header>
+<div class="stamp" id="stamp"></div><h1 id="title"></h1><p id="line"></p><div class="foot" id="foot"></div>
+<script>
+const cards = {
+  letter: ['Office of Surface Standards', 'Friendly reminder', 'Someone you know is not in compliance.', 'Serve them a Strongly Worded Letter. Choose the resident, the violation and the tone.', 'A parody · moonhoa.com/letter'],
+  certificate: ['Office of the Register', 'Under review', 'Certificate of Residency', 'Residency of the Moon is automatic. Paperwork confirming it is a courtesy.', 'A parody. Not a real document · moonhoa.com/certificate'],
+  dues: ['Office of the Treasurer', 'Payment due', '2027 Dues Notice', '200 Oxygen Credits, due 1 January. There is no way to pay. This does not affect the deadline.', 'A parody. Nothing can be paid · moonhoa.com/dues'],
+};
+const card = cards[new URLSearchParams(location.search).get('card')];
+['office', 'stamp', 'title', 'line', 'foot'].forEach((id, i) => { document.getElementById(id).textContent = card[i]; });
+</script>

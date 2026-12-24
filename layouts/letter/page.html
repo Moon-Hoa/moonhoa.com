@@ -11,11 +11,9 @@
       {{- range hugo.Data.craters }}<option>{{ . }}</option>{{ end }}</select></div>
     <div><label for="v">Violation</label><select id="v" name="v">{{ range hugo.Data.violations }}<option value="{{ .id }}"{{ if eq .id $.Params.violation }} selected{{ end }}>{{ .label }}</option>{{ end }}</select></div>
     <div><label for="level">Tone</label><select id="level" name="level"><option value="0">Friendly Reminder</option><option value="1">Second Notice</option><option value="2">Final Friendly Reminder</option></select></div>
-    <button class="btn" type="button" id="letter-share">Serve This Letter</button>
-    <button class="btn ghost" type="button" id="letter-image">Download as Image</button>
-    <button class="btn ghost" type="button" onclick="window.print()">Print</button>
+    {{ partial "share.html" "Serve This Letter" }}
   </form>
-  <article class="card letter" id="letter" aria-live="polite">
+  <article class="card letter" id="letter">
     <div class="letterhead"><strong>Moon Homeowners Association<br><small>Office of Surface Standards</small></strong><span id="l-meta"></span></div>
     <p><span class="stamp" id="l-stamp"></span></p>
     <p id="l-to"></p>
@@ -31,6 +29,5 @@
 {{ end }}
 {{ define "scripts" }}
 <script type="application/json" id="violations">{{ hugo.Data.violations | jsonify | safeJS }}</script>
-{{- $js := resources.Get "js/letter.js" | minify | fingerprint }}
-<script src="{{ $js.RelPermalink }}" defer></script>
+{{ partial "scripts.html" (slice "share" "letter") }}
 {{ end }}

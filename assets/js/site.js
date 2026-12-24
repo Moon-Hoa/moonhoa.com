@@ -2,6 +2,7 @@
   const dismiss = document.getElementById('reminder-dismiss');
   dismiss?.addEventListener('click', () => {
     document.getElementById('reminder-text').textContent = 'Your request to dismiss this reminder has been received and will be considered at the next Board meeting.';
+    document.getElementById('reminder-text').focus();
     dismiss.remove();
   });
 

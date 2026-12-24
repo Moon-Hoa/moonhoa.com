@@ -1,0 +1,40 @@
+{{ define "main" }}
+<section class="no-print">
+  <p class="eyebrow">Invoice 2027-0101</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede" id="dues-intro">Someone you know lives under the Moon and has paid nothing towards it. Send them the notice.</p>
+  <p class="meta">A parody. Oxygen Credits are not money and there is nothing to pay. Nothing you type here is stored or sent to us. A share link carries your entries in its address, so they travel wherever the link does.</p>
+</section>
+<div class="letter-layout">
+  <form class="card no-print" id="dues-form">
+    <div><label for="to">Name of resident</label><input id="to" name="to" maxlength="40" autocomplete="off" placeholder="e.g. Dave"></div>
+    <div><label for="crater">Crater of residence</label><select id="crater" name="crater">
+      {{- range hugo.Data.craters }}<option>{{ . }}</option>{{ end }}</select></div>
+    <div><label for="class">Dues category</label><select id="class" name="class"><option value="standard">Standard</option><option value="share">Crater-Share</option><option value="premium">Premium Compliance (small pin)</option></select></div>
+    <div><label for="extra">Also outstanding</label><select id="extra" name="extra"><option value="none">Nothing, so far</option><option value="pool">Pool reserve contribution</option><option value="sigh">Expressive sighing</option><option value="dust">Dust drift</option><option value="snowman">A second inflatable snowman</option><option value="landing">Late landing</option><option value="martian">Inflatable Martian</option></select></div>
+    {{ partial "share.html" "Send This Notice" }}
+  </form>
+  <article class="card certificate invoice" id="invoice">
+    <div class="letterhead"><strong>Moon Homeowners Association<br><small>Office of the Treasurer</small></strong><span id="d-meta"></span></div>
+    <h2>2027 Dues Notice</h2>
+    <p id="d-to"></p>
+    <p id="d-open"></p>
+    <table>
+      <thead><tr><th scope="col">Item</th><th scope="col">Amount</th></tr></thead>
+      <tbody>
+        <tr><td id="d-item"></td><td id="d-dues"></td></tr>
+        <tr><td id="d-extra"></td><td id="d-charge"></td></tr>
+        <tr><td>Your explanation</td><td>Not accepted</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total due 1 January 2027</th><td id="d-total"></td></tr></tfoot>
+    </table>
+    <p id="d-remark"></p>
+    <p><strong>How to pay:</strong> There is no way to pay. This does not affect the deadline, which is 00:00 UTC (§4.3.2).</p>
+    <p class="cert-terms">Unpaid after 31 January: a surcharge of 15 OC. After 2 March: a further 20 OC. After 1 April: a Strongly Worded Letter and a review of your record (§6.1.2).</p>
+    <p class="cert-parody">PARODY. Not a real invoice, debt or demand for payment. Oxygen Credits are not money. moonhoa.com</p>
+  </article>
+</div>
+{{ end }}
+{{ define "scripts" }}
+{{ partial "scripts.html" (slice "share" "dues") }}
+{{ end }}

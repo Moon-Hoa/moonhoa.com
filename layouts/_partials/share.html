@@ -1,0 +1,15 @@
+{{- /* Buttons for assets/js/share.js. Context: the label of the main button. */ -}}
+<div class="share">
+  <button class="btn" type="button" data-act="send">{{ . }}</button>
+  <div class="share-row" role="group" aria-label="Send the link">
+    <button class="btn ghost" type="button" data-act="copy">Copy Link</button>
+    <a class="btn ghost" data-net="x" href="https://x.com/intent/post" target="_blank" rel="noopener">X<span class="sr-only"> (opens in a new tab)</span></a>
+    <a class="btn ghost" data-net="threads" href="https://www.threads.com/intent/post" target="_blank" rel="noopener">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+    <a class="btn ghost" data-net="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
+  </div>
+  <div class="share-row" role="group" aria-label="Keep a copy">
+    <button class="btn ghost" type="button" data-act="save">Save Image</button>
+    <button class="btn ghost" type="button" data-act="print">Print</button>
+  </div>
+  <p class="share-status" role="status"></p>
+</div>

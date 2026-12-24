@@ -1,19 +1,24 @@
+/* Libre Caslon Text and Public Sans, Latin subsets, SIL Open Font Licence. Self-hosted so that pages never wait on another site. */
+@font-face{font-family:'Libre Caslon Text';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/libre-caslon-text-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/libre-caslon-text.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/libre-caslon-text-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/public-sans.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 :root{--paper:#f5f3ee;--card:#fff;--ink:#17212b;--muted:#59636d;--line:#dcd8cf;--green:#1f4d3a;--green-dark:#143427;--green-tint:#e6ede8;--red:#a93220;--yellow:#f4d865;
 --serif:'Libre Caslon Text',Georgia,serif;--sans:'Public Sans',system-ui,-apple-system,sans-serif}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans)}
 a{color:var(--green);text-underline-offset:3px}
 h1,h2,h3{font-family:var(--serif);line-height:1.2;text-wrap:balance}
 h1{font-size:clamp(2rem,5vw,3.25rem)}
-h2{font-size:1.6rem}
+h2,.notice h1{font-size:1.6rem}
 h3{font-size:1.15rem}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 .narrow{max-width:760px}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--card);padding:8px;z-index:9}
 .reminder{background:var(--yellow);font-size:.85rem}
 .reminder .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-top:7px;padding-bottom:7px}
-.reminder button{background:none;border:0;font:inherit;text-decoration:underline;cursor:pointer;white-space:nowrap}
+.reminder button{background:none;border:0;font:inherit;text-decoration:underline;cursor:pointer;white-space:nowrap;min-height:32px}
 .site-header{background:var(--card);border-bottom:1px solid var(--line)}
 .site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-top:14px;padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);margin-right:auto}
@@ -28,7 +33,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--green)}
 .site-header .cta{padding:8px 14px;white-space:nowrap}
 .site-header .short{display:none}
 .btn.ghost{background:transparent;color:var(--green)}.btn.ghost:hover{background:var(--green-tint)}
-main{display:block;padding-bottom:64px}
+main.wrap{display:block;padding-bottom:64px}
 section{margin-top:56px}
 .eyebrow{color:var(--green);font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
 .lede{font-size:1.1rem;color:var(--muted);max-width:56ch;margin-top:14px}
@@ -65,14 +70,21 @@ details.toc ul{list-style:none;padding-left:14px;font-size:.9rem;margin-top:6px}
 .site-footer p+p{margin-top:10px}
 .letter-layout{display:grid;grid-template-columns:320px 1fr;gap:28px;margin-top:28px;align-items:start}
 label{display:block;font-weight:600;font-size:.85rem;margin-bottom:4px}
-input,select{width:100%;font:inherit;padding:9px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+input,select{width:100%;font:inherit;padding:9px 10px;border:1.5px solid #8a8578;border-radius:6px;background:var(--card);color:var(--ink)}
 form>*+*{margin-top:16px}
 .letter{font-family:var(--serif);font-size:.95rem;padding:40px;overflow-wrap:anywhere}
 .letter>*+*{margin-top:14px}
 .letterhead{border-bottom:3px double var(--green);padding-bottom:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .fine-print{font:.72rem var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
 :focus-visible{outline:3px solid #2b7a5a;outline-offset:2px}
-@media (max-width:820px){.hero,.letter-layout{grid-template-columns:1fr}.hero{margin-top:32px}.letter{padding:24px}.served .letter{order:-1}nav{gap:4px 16px;font-size:.86rem}}
+@media (max-width:820px){.hero,.letter-layout{grid-template-columns:1fr}.hero{margin-top:32px}.letter{padding:24px}.served>article{order:-1}nav{gap:4px 16px;font-size:.86rem}}
+@media (min-width:601px) and (max-width:999px){
+.site-header .wrap{gap:10px 14px}
+.site-header nav{gap:4px 12px;font-size:.84rem}
+.site-header .long,.brand small{display:none}
+.site-header .short{display:inline}
+.brand strong{font-size:.95rem;max-width:11em}
+}
 @media (max-width:600px){
 .site-header .wrap{gap:8px 10px;padding-top:12px;padding-bottom:10px}
 .brand{flex:1;min-width:0;gap:10px;margin-right:0}
@@ -84,7 +96,7 @@ nav{order:3;width:100%;justify-content:space-between;flex-wrap:nowrap;gap:8px}
 .site-header .short{display:inline}
 }
 @media (max-width:360px){.brand small{display:none}.brand strong{font-size:.9rem}}
-@media print{.reminder,.site-header,.site-footer,.no-print,details.toc{display:none!important}body{background:#fff;font-size:10.5pt}main{padding:0}.narrow{max-width:none}.prose h2,.prose h3,.prose h4{break-after:avoid}.letter{border:0}}
+@media print{.reminder,.site-header,.site-footer,.no-print,details.toc{display:none!important}body{background:#fff;font-size:10.5pt}main.wrap{padding:0}.narrow{max-width:none}.prose h2,.prose h3,.prose h4{break-after:avoid}.letter{border:0}}
 
 /* ---- Certificate of Residency (/certificate/) ---- */
 .lede+.meta{margin-top:14px}
@@ -102,3 +114,19 @@ nav{order:3;width:100%;justify-content:space-between;flex-wrap:nowrap;gap:8px}
 .certificate .cert-parody{font:700 .72rem/1.5 var(--sans);color:var(--red)}
 @media screen and (max-width:520px){.certificate{padding:24px 16px}.cert-fields,.signatures{grid-template-columns:1fr}.cert-name{font-size:1.7rem}}
 @media print{.letter-layout{display:block;margin:0}.certificate{break-inside:avoid;padding:20px 28px;font-size:10.5pt}.certificate>*+*{margin-top:7px}.certificate>svg{width:60px;height:60px}.cert-fields{grid-template-columns:repeat(3,auto);justify-content:space-between;padding:10px 0}}
+
+/* ---- Sharing (layouts/_partials/share.html) ---- */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.share .btn{text-align:center;padding:10px 14px}
+.share>.btn{width:100%}
+.share-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.share-status{min-height:1.65em;margin-top:8px;font-size:.85rem;color:var(--muted)}
+
+/* ---- 2027 Dues Notice (/dues/) ---- */
+.invoice{text-align:left}
+.invoice table{background:transparent}
+.invoice td:last-child,.invoice th:last-child{text-align:right;white-space:nowrap}
+.invoice tfoot th{background:transparent;color:var(--ink)}
+.invoice tfoot td{font-weight:700;color:var(--red)}
+.invoice td:last-child,.invoice th:last-child{overflow-wrap:normal}
+@media screen and (max-width:520px){.invoice th,.invoice td{padding:8px}}

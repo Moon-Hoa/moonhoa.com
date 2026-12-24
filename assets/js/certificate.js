@@ -20,6 +20,7 @@
     if (el.tagName === 'INPUT') el.value = value.slice(0, el.maxLength);
     else if ([...el.options].some((o) => o.value === value)) el.value = value;
   }
+  if (params.has('resident')) document.querySelector('.letter-layout').classList.add('served');
   if (params.has('resident')) $('cert-intro').textContent = 'A certificate has been forwarded to you. You may inspect it, or obtain one of your own.';
 
   let cert;
@@ -43,23 +44,8 @@
     for (const [key, text] of Object.entries(cert)) $('c-' + key).textContent = text;
   };
 
-  form.addEventListener('input', render);
-  form.addEventListener('submit', (e) => e.preventDefault());
-
-  $('cert-share').addEventListener('click', async (e) => {
-    const url = `${location.origin}/certificate/#${new URLSearchParams(new FormData(form))}`;
-    try {
-      if (navigator.share) { await navigator.share({ title: 'Moon HOA Certificate of Residency (parody)', url }); return; }
-      await navigator.clipboard.writeText(url);
-      e.target.textContent = 'Link Copied — Retain for Your Records';
-    } catch (err) {
-      if (err.name !== 'AbortError') prompt('Copy this link:', url);
-    }
-  });
-
   // 1080x1350 portrait, sized for social posts.
-  $('cert-image').addEventListener('click', async () => {
-    await document.fonts.ready;
+  const draw = async () => {
     const svg = document.querySelector('#certificate svg').cloneNode(true);
     svg.setAttribute('width', 150); svg.setAttribute('height', 150);
     const seal = new Image();
@@ -124,9 +110,16 @@
     text('[Position Vacant — Intent Endorsed]', 1238, `20px ${serif}`, muted, 790, 400);
     text(parody, 1286, `700 21px ${sans}`, red);
 
-    const a = Object.assign(document.createElement('a'), { download: 'moon-hoa-certificate.png', href: canvas.toDataURL('image/png') });
-    a.click();
-  });
+    return canvas;
+  };
 
+  const update = window.moonShare({
+    text: () => 'A Certificate of Residency from the Moon Homeowners Association (a parody).',
+    link: () => `${location.origin}/certificate/#${new URLSearchParams(new FormData(form))}`,
+    draw, file: 'moon-hoa-certificate.png',
+  });
+  form.addEventListener('input', () => { render(); update(); });
+  form.addEventListener('submit', (e) => e.preventDefault());
   render();
+  update();
 })();
