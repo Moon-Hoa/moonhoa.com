@@ -1,22 +1,52 @@
 {{ define "main" }}
+{{- $v := partial "volumes.html" . }}
+{{- $first := eq .RelPermalink "/charter/" }}
+{{- $n := 0 }}{{ range $i, $p := $v.list }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $n = $i }}{{ end }}{{ end }}
+{{- if $first }}
+<section class="library">
+  <p class="eyebrow">LRA-CHARTER-1973-REV.7 · Twelve volumes</p>
+  <h1>{{ .Title }}</h1>
+  <div class="no-print">
+    <p class="lede">There are twelve volumes. You are deemed to have read all of them.</p>
+    <dl class="figures">
+      <div><dt>Volumes</dt><dd>{{ len $v.list }}</dd></div>
+      <div><dt>Words</dt><dd>{{ lang.FormatNumber 0 $v.words }}</dd></div>
+      <div><dt>Pages in Appendix Q</dt><dd>847</dd></div>
+      <div><dt>Reading time</dt><dd>{{ math.Round (div (float $v.words) 13200) }} hours</dd></div>
+    </dl>
+    {{ partial "shelf.html" . }}
+    <div class="actions"><a class="btn" href="#volume-i">Begin at Volume I</a><a class="btn ghost" href="/appendix-q.pdf">Open Appendix Q (847 pages)</a><a class="btn ghost" href="/forms/">Print a Form</a></div>
+    <h2 class="catalogue">What you have agreed to</h2>
+    <div class="grid">
+      {{- range $v.list }}
+      <a class="card tile volume" href="{{ .RelPermalink }}{{ if not .Params.volume }}#volume-i{{ end }}"><span class="eyebrow">Volume {{ .Params.volume | default "I" }}</span><h3>{{ if .Params.volume }}{{ .Title }}{{ else }}The Charter{{ end }}</h3><p>{{ .Params.summaryLine | default .Description }}</p><p class="length">{{ lang.FormatNumber 0 .WordCount }} words</p></a>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}
 <div class="narrow">
-  <section>
-    <p class="eyebrow">LRA-CHARTER-1973-REV.7 · Volume {{ .Params.volume | default "I" }} of XII</p>
+  <section{{ if $first }} id="volume-i"{{ end }}>
+    {{- if $first }}
+    <div class="no-print"><p class="eyebrow">Volume I of XII</p><h2>Volume I: The Charter</h2></div>
+    {{- else }}
+    <p class="eyebrow">LRA-CHARTER-1973-REV.7 · Volume {{ .Params.volume }} of XII</p>
     <h1>{{ .Title }}</h1>
+    <p class="meta no-print">{{ lang.FormatNumber 0 .WordCount }} words. There are eleven other volumes.</p>
+    <nav class="chips no-print" aria-label="Volumes of the Charter">
+      {{- range $v.list }}<a href="{{ .RelPermalink }}" title="{{ .Params.spine }}"{{ if eq .RelPermalink $.RelPermalink }} aria-current="page"{{ end }}><span class="sr-only">Volume </span>{{ .Params.volume | default "I" }}</a>{{ end }}
+    </nav>
+    {{- end }}
     {{ with .Params.pdf }}<div class="actions no-print"><a class="btn" href="{{ . }}">{{ $.Params.pdfLabel | default "Download the PDF" }}</a></div>{{ end }}
     {{ if .Fragments.Identifiers }}<details class="card toc"><summary>Table of contents</summary>{{ .TableOfContents }}</details>{{ end }}
   </section>
   <div class="prose" style="margin-top:24px">{{ .Content }}</div>
-  <nav class="volumes no-print" aria-label="Volumes of the Charter">
-    <h2>The remaining volumes</h2>
-    <p>Residents are required to read all twelve.</p>
-    <ul>
-      <li>{{ if eq .RelPermalink "/charter/" }}<strong>Volume I: The Charter</strong> (you are here){{ else }}<a href="/charter/">Volume I: The Charter</a>{{ end }}</li>
-      {{- range sort (where site.RegularPages "Section" "volumes") "Weight" }}
-      <li>{{ if eq .RelPermalink $.RelPermalink }}<strong>Volume {{ .Params.volume }}: {{ .Title }}</strong> (you are here){{ else }}<a href="{{ .RelPermalink }}">Volume {{ .Params.volume }}: {{ .Title }}</a>{{ end }}</li>
-      {{- end }}
-    </ul>
-    <p>See also the <a href="/forms/">Schedule of Forms</a>, which can be printed, and <a href="/appendix-q.pdf">Appendix Q</a>, which should not be.</p>
-  </nav>
 </div>
+<section class="onward no-print" aria-labelledby="onward">
+  {{- $next := index $v.list (cond (eq $n 11) 0 (add $n 1)) }}
+  <p class="eyebrow">End of Volume {{ .Params.volume | default "I" }}</p>
+  <h2 id="onward">{{ if eq $n 11 }}That was the last volume. Residents usually begin again.{{ else }}You are not finished.{{ end }}</h2>
+  <div class="actions"><a class="btn" href="{{ $next.RelPermalink }}{{ if eq $n 11 }}#volume-i{{ end }}">Continue to Volume {{ $next.Params.volume | default "I" }}: {{ $next.Params.spine }}</a>{{ if $first }}<a class="btn ghost" href="/forms/">Print a Form</a>{{ else }}<a class="btn ghost" href="/charter/">All twelve volumes</a>{{ end }}</div>
+  {{ partial "shelf.html" . }}
+</section>
 {{ end }}

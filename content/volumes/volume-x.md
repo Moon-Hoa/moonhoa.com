@@ -1,6 +1,7 @@
 ---
 title: "The Full Moon Party Historical Record"
 volume: X
+spine: "Full Moon Parties"
 weight: 10
 url: /charter/volume-x/
 type: charter

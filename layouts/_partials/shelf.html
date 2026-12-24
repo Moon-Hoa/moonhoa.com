@@ -1,0 +1,6 @@
+{{- /* The twelve volumes as book spines. Each is as thick as its volume is long. */ -}}
+<ul class="shelf no-print">
+  {{- range (partial "volumes.html" .).list }}
+  <li style="flex-grow:{{ div .WordCount 100 }}"><a href="{{ .RelPermalink }}{{ if not .Params.volume }}#volume-i{{ end }}"{{ if eq .RelPermalink $.RelPermalink }} aria-current="page"{{ end }}><span class="sr-only">Volume </span><b>{{ .Params.volume | default "I" }}</b><span class="spine">{{ .Params.spine }}</span></a></li>
+  {{- end }}
+</ul>

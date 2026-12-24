@@ -23,7 +23,7 @@ hugo --minify && python3 scripts/check_site.py public
 | Notice for a later day | give it a future `date`; the nightly rebuild publishes it |
 | Look and feel | `assets/css/main.css`, `layouts/` |
 | Charter | `content/charter.md`, then regenerate `static/lunar-residential-charter.pdf` by printing `/charter/` to PDF |
-| Charter Volumes II to XII | `content/volumes/` |
+| Charter Volumes II to XII | `content/volumes/` (`spine:` is the short title on the bookshelf; order and thickness are worked out at build time) |
 | Printable forms | `data/forms.yaml`, then `scripts/forms/build.py`; listed at `/forms/` |
 | Appendix Q (847 pages) | `scripts/appendix-q/build.py` |
 

@@ -1,6 +1,7 @@
 ---
 title: "Subterranean Boundary Reference Map & Geological Standards"
 volume: V
+spine: "Underground Boundaries"
 weight: 5
 url: /charter/volume-v/
 type: charter

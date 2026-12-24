@@ -1,7 +1,29 @@
 <footer class="site-footer"><div class="wrap">
-  <p><strong>Moon Homeowners Association</strong> · Chartered 1973 · Sea of Tranquility, Sector Alpha</p>
-  <p>Correspondence: <a href="mailto:board@moonhoa.com">board@moonhoa.com</a>. All messages are considered. Most are considered spam. Concerns about a resident: <a href="/report/">Report a Neighbour</a>.</p>
-  <p>The Moon HOA is a parody. It holds no legal authority over the Moon, a situation the Board regards as temporary. It is not affiliated with or endorsed by NASA, SpaceX or any other organisation it has written to.</p>
-  <p>Privacy: visits are counted with Cloudflare Web Analytics, which uses no cookies. Concerns filed through <a href="/report/">Report a Neighbour</a> are processed by Tally. The Board’s own opinion of you is kept on paper.</p>
-  <p>This concludes your friendly reminder. It will not be your last.</p>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="/">{{ partial "seal.html" . }}<span><strong>Moon Homeowners Association</strong><small>Chartered 1973 · Sea of Tranquility</small></span></a>
+      <div class="actions"><a class="btn light" href="/letter/">Issue a Letter</a><a class="btn outline" href="/report/">Report a Neighbour</a></div>
+    </div>
+    <nav aria-labelledby="foot-send"><h2 id="foot-send">Send or print</h2><ul>
+      <li><a href="/dues/">2027 Dues Notice</a></li>
+      <li><a href="/certificate/">Certificate of Residency</a></li>
+      <li><a href="/forms/">Schedule of Forms</a></li>
+    </ul></nav>
+    <nav aria-labelledby="foot-read"><h2 id="foot-read">Required reading</h2><ul>
+      <li><a href="/charter/">The Charter (12 volumes)</a></li>
+      <li><a href="/appendix-q.pdf">Appendix Q (847 pages)</a></li>
+      <li><a href="/rules/">Rules &amp; Fines</a></li>
+    </ul></nav>
+    <nav aria-labelledby="foot-contact"><h2 id="foot-contact">The Board is watching</h2><ul>
+      <li><a href="https://www.instagram.com/moon_home_owners_association/">Instagram</a></li>
+      <li><a href="https://www.threads.com/@moon_home_owners_association">Threads</a></li>
+      <li><a href="https://x.com/themoonhoa">X</a></li>
+      <li><a href="mailto:board@moonhoa.com">board@moonhoa.com</a></li>
+    </ul></nav>
+  </div>
+  <div class="footer-legal">
+    <p><strong>This is a parody.</strong> The Moon HOA has no legal authority over the Moon, a situation the Board regards as temporary. It is not affiliated with or endorsed by NASA, SpaceX or any other organisation it has written to.</p>
+    <p><strong>Privacy.</strong> Visits are counted with Cloudflare Web Analytics, which uses no cookies. Reports about neighbours are processed by Tally. The Board’s own opinion of you is kept on paper.</p>
+    <p>This concludes your friendly reminder. It will not be your last.</p>
+  </div>
 </div></footer>

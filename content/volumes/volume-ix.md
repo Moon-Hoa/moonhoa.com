@@ -1,6 +1,7 @@
 ---
 title: "Glossary & Defined Terms Index"
 volume: IX
+spine: "Glossary"
 weight: 9
 url: /charter/volume-ix/
 type: charter

@@ -1,6 +1,7 @@
 ---
 title: "Aesthetic Review Committee Rulings & Design Guidance"
 volume: VIII
+spine: "Rulings on Taste"
 weight: 8
 url: /charter/volume-viii/
 type: charter

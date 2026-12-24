@@ -1,6 +1,7 @@
 ---
 title: "Footnotes to Footnotes"
 volume: XII
+spine: "Footnotes to Footnotes"
 weight: 12
 url: /charter/volume-xii/
 type: charter

@@ -1,6 +1,7 @@
 ---
 title: "LRA-Approved Contractors, Assessors & Suppliers Directory"
 volume: III
+spine: "Approved Contractors"
 weight: 3
 url: /charter/volume-iii/
 type: charter

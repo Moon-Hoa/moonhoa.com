@@ -19,6 +19,15 @@
   </aside>
 </div>
 
+{{ $v := partial "volumes.html" . }}
+<section>
+  <p class="eyebrow">Required reading</p>
+  <h2>The Charter, in {{ len $v.list }} volumes</h2>
+  <p class="lede">{{ lang.FormatNumber 0 $v.words }} words, not counting Appendix Q, which is 847 pages. You agreed to all of it by looking up.</p>
+  {{ partial "shelf.html" . }}
+  <div class="actions"><a class="btn" href="/charter/">See All Twelve Volumes</a><a class="btn ghost" href="/appendix-q.pdf">Open Appendix Q</a></div>
+</section>
+
 {{ $notices := (where site.RegularPages "Section" "notices").ByDate.Reverse }}
 {{/* A notice is pinned while urgent and, if it has pinUntil, before that date. */}}
 {{ $pinned := slice }}

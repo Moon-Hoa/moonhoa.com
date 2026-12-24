@@ -1,6 +1,7 @@
 ---
 title: "Tribunal Precedent Digest (1973–1977)"
 volume: VII
+spine: "Tribunal Digest"
 weight: 7
 url: /charter/volume-vii/
 type: charter

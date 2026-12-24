@@ -1,0 +1,6 @@
+{{- /* All twelve volumes in order. Returns {list, words}; add a volume by adding a page to content/volumes/. */ -}}
+{{- $list := slice (site.GetPage "/charter") -}}
+{{- range sort (where site.RegularPages "Section" "volumes") "Weight" }}{{ $list = $list | append . }}{{ end -}}
+{{- $words := 0 -}}
+{{- range $list }}{{ $words = add $words .WordCount }}{{ end -}}
+{{- return dict "list" $list "words" $words -}}

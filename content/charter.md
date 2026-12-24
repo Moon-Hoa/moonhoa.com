@@ -2,6 +2,8 @@
 title: "Lunar Residential Charter of 1973"
 description: "The supreme governing document of residential life on the Moon. Including all amendments, addenda, footnotes and the full Howling Ordinance."
 type: charter
+spine: "The Charter"
+summaryLine: "The rules themselves: eight sections, ten schedules and a flowchart. Every other volume refers back to this one."
 pdf: "/lunar-residential-charter.pdf"
 ---
 

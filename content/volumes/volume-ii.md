@@ -1,6 +1,7 @@
 ---
 title: "Full Howling Ordinance Jurisprudence"
 volume: II
+spine: "Howling Case Law"
 weight: 2
 url: /charter/volume-ii/
 type: charter

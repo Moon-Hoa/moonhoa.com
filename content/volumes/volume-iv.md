@@ -1,6 +1,7 @@
 ---
 title: "Dust Drift Liability Matrix"
 volume: IV
+spine: "Dust Drift Liability"
 weight: 4
 url: /charter/volume-iv/
 type: charter

@@ -1,6 +1,7 @@
 ---
 title: "Full Schedule of Forms"
 volume: VI
+spine: "Schedule of Forms"
 weight: 6
 url: /charter/volume-vi/
 type: charter
