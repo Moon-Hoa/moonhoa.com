@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="narrow">
+  {{ if eq .Section "notices" }}
+  <section>{{ partial "notice.html" . }}
+    <div class="actions"><button type="button" class="btn" data-share="https://moonhoa.com{{ .RelPermalink }}">Forward to a Non-Compliant Neighbour</button><a class="btn ghost" href="/notices/">All notices</a></div>
+  </section>
+  {{ else }}
+  <section><h1>{{ .Title }}</h1></section>
+  <div class="prose" style="margin-top:24px">{{ .Content }}</div>
+  {{ end }}
+</div>
+{{ end }}

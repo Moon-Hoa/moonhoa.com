@@ -1,0 +1,36 @@
+{{ define "main" }}
+<section class="no-print">
+  <p class="eyebrow">Form LRA-VIO-1</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede" id="letter-intro">Know someone who is not in compliance? Of course you do. Nothing you type here is stored or sent to us.</p>
+</section>
+<div class="letter-layout">
+  <form class="card no-print" id="letter-form">
+    <div><label for="to">Name of offending resident</label><input id="to" name="to" maxlength="40" autocomplete="off" placeholder="e.g. Dave"></div>
+    <div><label for="crater">Crater of residence</label><select id="crater" name="crater">
+      {{- range slice "Tycho" "Copernicus" "Kepler" "Plato" "Aristarchus" "Clavius" "Grimaldi" "Gassendi" "Ptolemaeus" "Archimedes" }}<option>{{ . }}</option>{{ end }}</select></div>
+    <div><label for="v">Violation</label><select id="v" name="v">{{ range hugo.Data.violations }}<option value="{{ .id }}">{{ .label }}</option>{{ end }}</select></div>
+    <div><label for="level">Tone</label><select id="level" name="level"><option value="0">Friendly Reminder</option><option value="1">Second Notice</option><option value="2">Final Friendly Reminder</option></select></div>
+    <button class="btn" type="button" id="letter-share">Serve This Letter</button>
+    <button class="btn ghost" type="button" id="letter-image">Download as Image</button>
+    <button class="btn ghost" type="button" onclick="window.print()">Print</button>
+  </form>
+  <article class="card letter" id="letter" aria-live="polite">
+    <div class="letterhead"><strong>Moon Homeowners Association<br><small>Office of Surface Standards</small></strong><span id="l-meta"></span></div>
+    <p><span class="stamp" id="l-stamp"></span></p>
+    <p id="l-to"></p>
+    <p id="l-open"></p>
+    <p id="l-finding"></p>
+    <p id="l-fine"></p>
+    <p id="l-remedy"></p>
+    <p id="l-close"></p>
+    <p><em>The Board</em><br>Keeper of the Dust Drift Ledger: [Position Vacant — Intent Endorsed]</p>
+    <p class="fine-print">PARODY. Not a real legal notice, fine or demand for payment. moonhoa.com</p>
+  </article>
+</div>
+{{ end }}
+{{ define "scripts" }}
+<script type="application/json" id="violations">{{ hugo.Data.violations | jsonify | safeJS }}</script>
+{{- $js := resources.Get "js/letter.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="narrow">
+  <section>
+    <p class="eyebrow">LRA-CHARTER-1973-REV.7 · Volume I of XII</p>
+    <h1>{{ .Title }}</h1>
+    <div class="actions no-print"><a class="btn" href="/lunar-residential-charter.pdf">Download the PDF</a></div>
+    <details class="card toc"><summary>Table of contents</summary>{{ .TableOfContents }}</details>
+  </section>
+  <div class="prose" style="margin-top:24px">{{ .Content }}</div>
+</div>
+{{ end }}

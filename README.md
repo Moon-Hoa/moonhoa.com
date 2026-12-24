@@ -1,0 +1,24 @@
+# moonhoa.com
+
+The official portal of the Moon Homeowners Association. A parody.
+
+Built with [Hugo](https://gohugo.io/) and deployed to GitHub Pages by `.github/workflows/site.yml`.
+
+## Work on it
+
+```sh
+hugo server                                   # preview at http://localhost:1313
+hugo --minify && python3 scripts/check_site.py public
+```
+
+## Where things live
+
+| To change | Edit |
+|---|---|
+| Publish a notice | add a file to `content/notices/` (`urgent: true` pins it to the home page) |
+| Rules, community, board pages | `content/*.md` |
+| Letter generator violations | `data/violations.yaml` |
+| Look and feel | `assets/css/main.css`, `layouts/` |
+| Charter | `content/charter.md`, then regenerate `static/lunar-residential-charter.pdf` by printing `/charter/` to PDF |
+
+Every change goes through a pull request.

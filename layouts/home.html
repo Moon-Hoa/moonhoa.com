@@ -1,0 +1,41 @@
+{{ define "main" }}
+<div class="hero">
+  <div>
+    <p class="eyebrow">Official resident portal · Est. 1973</p>
+    <h1>A well-kept Moon is everyone's responsibility.</h1>
+    <p class="lede">The Moon Homeowners Association upholds property standards, community decorum and dust containment across the lunar near side. Your membership is automatic and cannot be cancelled.</p>
+    <div class="actions"><a class="btn" href="/letter/">Issue a Strongly Worded Letter</a><a class="btn ghost" href="/charter/">Read all 4,200 pages</a></div>
+  </div>
+  <aside class="card status">
+    <h2>Today's compliance report</h2>
+    <dl>
+      <div><dt>Moon illumination</dt><dd data-illumination>Under review</dd></div>
+      <div><dt>Board position on this</dt><dd data-position>Concerned</dd></div>
+      <div><dt>Days since an unapproved crater</dt><dd data-days-since="{{ site.Params.lastUnapprovedCrater }}">Under review</dd></div>
+      <div><dt>Community pool</dt><dd>Missing</dd></div>
+      <div><dt>Keeper of the Dust Drift Ledger</dt><dd>Vacant</dd></div>
+    </dl>
+  </aside>
+</div>
+
+{{ $notices := (where site.RegularPages "Section" "notices").ByDate.Reverse }}
+{{ $pinned := where $notices "Params.urgent" true }}
+{{ with index $pinned 0 }}
+<section id="bulletin">
+  <p class="eyebrow">Emergency bulletin</p>
+  {{ partial "notice.html" . }}
+  <div class="actions"><button type="button" class="btn" data-share="https://moonhoa.com{{ .RelPermalink }}">Forward to a Non-Compliant Neighbour</button></div>
+</section>
+{{ end }}
+
+<section>
+  <p class="eyebrow">Recent enforcement activity</p>
+  <h2>The Board has been busy</h2>
+  <div class="grid">
+    {{- range first 6 (where $notices "Params.urgent" "!=" true) }}
+    <a class="card tile" href="{{ .RelPermalink }}"><div class="meta"><span class="stamp">{{ .Params.stamp }}</span></div><h3>{{ .Title }}</h3><p>{{ .Description }}</p></a>
+    {{- end }}
+  </div>
+  <div class="actions"><a class="btn ghost" href="/notices/">All notices</a></div>
+</section>
+{{ end }}

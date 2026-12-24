@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div class="narrow">
+  <section><p class="eyebrow">Public record</p><h1>{{ .Title }}</h1><div class="lede">{{ .Content }}</div></section>
+  <section class="stack">{{ range .Pages.ByDate.Reverse }}{{ partial "notice.html" . }}{{ end }}</section>
+</div>
+{{ end }}

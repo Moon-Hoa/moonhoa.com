@@ -1,0 +1,5 @@
+<article class="card notice{{ if .Params.urgent }} urgent{{ end }}">
+  <div class="meta">{{ with .Params.stamp }}<span class="stamp">{{ . }}</span>{{ end }}<span>No. {{ .Params.number }}</span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></div>
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <div class="prose" style="margin-top:12px">{{ .Content }}</div>
+</article>
