@@ -20,9 +20,9 @@
 
 {{ $notices := (where site.RegularPages "Section" "notices").ByDate.Reverse }}
 {{ $pinned := where $notices "Params.urgent" true }}
-{{ with index $pinned 0 }}
-<section id="bulletin">
-  <p class="eyebrow">Emergency bulletin</p>
+{{ range $i, $bulletin := $pinned }}
+<section{{ if eq $i 0 }} id="bulletin"{{ end }}>
+  <p class="eyebrow">{{ if eq .Params.stamp "Urgent" }}Emergency bulletin{{ else }}Pinned notice{{ end }}</p>
   {{ partial "notice.html" . }}
   <div class="actions"><button type="button" class="btn" data-share="https://moonhoa.com{{ .RelPermalink }}">Forward to a Non-Compliant Neighbour</button></div>
 </section>
