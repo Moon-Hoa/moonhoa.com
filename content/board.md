@@ -16,6 +16,24 @@ The Board interprets, amends and enforces the Charter. It may decline to explain
 
 The Chairperson's seat is not subject to election. Her hand counts for two.
 
+## Committees
+
+Each is chaired by a seat, not a person. Remits and procedure are set out in [Charter §5.6](/charter/#-56-committees).
+
+| Committee | Chair | Meets |
+|---|---|---|
+| Architectural Review | Deputy Director of Surface Standards | Fortnightly |
+| Aesthetic Review | At-Large Member | Quarterly |
+| Craterscaping | At-Large Member | Monthly |
+| Legacy Equipment Preservation | Chief Albedo Officer (acting) | Monthly |
+| Telecommunications | Director of Community Relations | As required |
+| Social Events | Director of Community Relations | Monthly |
+| Audit & Finance | Treasurer | Monthly |
+| Nominating | Chairperson | Annually |
+| Grievance & Ethics | Deputy Director of Surface Standards | As required |
+
+Findings of the Grievance & Ethics Committee concerning the Board are forwarded to the Board.
+
 ## Contact the Association
 
 - **Official correspondence:** [admin@moonhoa.com](mailto:admin@moonhoa.com). All messages are automatically filtered to spam. Response time is one to three lunar cycles.

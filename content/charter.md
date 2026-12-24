@@ -76,6 +76,7 @@ For the purposes of this Charter, the following definitions apply. Where terms a
 | **The Monolith Exception** | A legacy carve-out from 1968 permitting one (1) pre-existing monolith per registered property, subject to height limits. No new monoliths have been approved since the incident. |
 | **The Tribunal** | The HOA’s internal appeals body. Composed of three Board members, one of whom is always the Chairperson. Described as “independent” in the glossy brochure. |
 | **Strongly Worded Letter** | The primary enforcement instrument of the Moon HOA. Legally non-binding but psychologically effective. Defined further in § 6.4. |
+| **Good Standing** | The condition of a resident to whom the Board has, for the moment, nothing to say. Defined further in § 2.5. |
 
 ## Part II — Residency & Membership
 
@@ -131,6 +132,16 @@ For the purposes of this Charter, the following definitions apply. Where terms a
 - The arrangement is registered with the Board on Form LRA-200-S (“Sublet Registration”) and the accompanying deposit of 15 oxygen credits is paid.
 
 **2.4.3** Crater-share arrangements, in which two or more residents jointly occupy a single crater, are permissible but must be formalised through the Board’s Crater-Share Registration process. All parties to a crater-share are jointly and severally liable for dust drift. The Board will hold whoever it can find.
+
+### § 2.5 Good Standing
+
+**2.5.1** A resident is in Good Standing if their dues are paid, their violations are remediated, and they have no outstanding records request that they have declined to withdraw (see § 5.7).
+
+**2.5.2** Good Standing is required to use the community amenities (§ 7.1), to sign a Resident Amendment Petition (§ 8.1.2), to stand for the At-Large seat, and to be taken seriously.
+
+**2.5.3** Residents not in Good Standing are listed in the Community Hall by lot number rather than by name, in order to protect their privacy. Lot numbers are displayed on every boundary marker.
+
+**2.5.4** Good Standing is not an award. It is the ordinary condition of a resident, and the Board is consistently surprised by how few of them are in it.
 
 ## Part III — Property Standards & Surface Maintenance
 
@@ -192,6 +203,46 @@ For the purposes of this Charter, the following definitions apply. Where terms a
 
 **3.5.3** Filling in a crater entirely is prohibited. The Board considers this a form of lunar heritage destruction and will respond accordingly.
 
+### § 3.6 Boundary Markers
+
+**3.6.1** The boundary of each registered property is indicated by markers placed by the Board. A marker may not be moved, rotated, decorated or leaned on (see § 4.5.1), including by a resident who is certain that it is in the wrong place.
+
+**3.6.2** Where a marker and a resident’s survey disagree, the marker is correct. Where a marker and the Board’s own survey disagree, the marker is still correct, and the survey is withdrawn.
+
+**3.6.3** Dust drift is measured from the marker (§ 3.2.2). Moving a marker 0.4 metres outward is therefore not a remediation of 0.4 metres of drift. It has been tried.
+
+### § 3.7 Exterior Finishes
+
+**3.7.1** Exterior surfaces must be finished in one of six approved colours: Regolith Grey, Reflective White, Tranquility Beige, Highland Tan, Crisium Slate or Heritage Bronze. Any change of finish requires the approval of the Architectural Review Committee (§ 5.6), including a change to the same colour from a different supplier.
+
+**3.7.2** Heritage Bronze reflects approximately 9% of incident light. It is therefore approved under this Section and non-compliant under § 3.1. Both findings stand.
+
+**3.7.3** A finish described by its owner as “basically Highland Tan” is not Highland Tan.
+
+### § 3.8 Exterior Lighting
+
+**3.8.1** Exterior lighting must be shielded, directed downward, and of a warmth the Board finds acceptable. No light may be directed at Earth, where it has been taken for a signal and, on one occasion, for an invitation.
+
+**3.8.2** Exterior lights must be switched off between 06:00 and 18:00 UTC, which is daytime on the Earth-synchronised schedule (§ 4.3). This applies throughout the 354 hours of lunar darkness, during which residents are expected to have their daytime in the dark.
+
+**3.8.3** This Section and the Howling Ordinance arose from the same resident, in the same complaint letter, in 1974. The Board has kept the letter. It has also kept an eye on the resident.
+
+### § 3.9 Debris & Stored Items
+
+**3.9.1** No resident may create or maintain a toss zone, being any area of a property to which items are thrown, kicked or gently floated on the understanding that they will be dealt with later. This should not need to be stated. It has been stated regardless.
+
+**3.9.2** In one-sixth gravity, items thrown within a property frequently leave it. An item does not cease to belong to the thrower by landing next door.
+
+**3.9.3** An item left on the surface does not become heritage through the passage of time. The Board has received this argument in respect of a sofa.
+
+### § 3.10 Seasonal Decorations
+
+**3.10.1** Seasonal decorations may be displayed from 14 Earth days before the occasion until 10 Earth days after it. Approved occasions are those listed in Appendix H. Earth occasions are tolerated on the same timetable.
+
+**3.10.2** Decorations for one occasion may not be left in place until it comes round again and described as early.
+
+**3.10.3** The limit of one inflatable ornament per property (§ 3.4.2) has no seasonal increase. A festive inflatable Martian is an inflatable Martian.
+
 ## Part IV — Behavioural Standards
 
 ### § 4.1 Noise Ordinance & Howling Regulations
@@ -251,6 +302,40 @@ For the purposes of this Charter, the following definitions apply. Where terms a
 - Writing on the lunar surface without a Lunar Surface Expression Permit (Form LRA-WRITE-1). This includes “MONS RULE,” “FREE THE CRATERS,” and one message in 1975 that the Board will not reproduce but has not forgotten.
 - Impersonating a Board member. The Board is aware this has happened. It was not funny.
 
+### § 4.6 Vehicles & Rovers
+
+**4.6.1** Every rover, buggy, hopper or other surface vehicle kept on a property must be registered with the Board (Form LRA-ROVER-1). No more than two may be visible from a neighbouring property without a Variance (Form LRA-442).
+
+**4.6.2** A vehicle that has not moved for 30 Earth days is deemed a structure (§ 3.3.2). A cover does not restart the period. A cover is also a structure.
+
+**4.6.3** Within 100 metres of another property, vehicles may not exceed 8 kilometres per hour. Regolith thrown by a wheel is dust drift (§ 3.2), and “I was only passing” is accepted as a statement of where it came from.
+
+### § 4.7 Companion Organisms
+
+**4.7.1** A resident keeping a companion organism is responsible for its howling, its dust, and any ornament it damages, including ornaments that were not approved in the first place.
+
+**4.7.2** Companion organisms must be registered. A registered life form is a Resident (§ 1.4), which has complicated the drafting of the registration form. It has been “in progress” since 1976. Keeping an unregistered companion organism is a violation. The Board does not see a difficulty.
+
+**4.7.3** Hydroponic plants are not companion organisms, however often they are spoken to.
+
+**4.7.4** The tardigrades that arrived without notice in 2019 have not applied for residency and are not being encouraged.
+
+### § 4.8 Emergency Powers
+
+**4.8.1** The Chairperson may declare an emergency, during which the Board may act without notice, meeting or explanation, and may suspend any provision of this Charter other than the date on which dues are payable.
+
+**4.8.2** Emergency powers have been declared four times. Three of the declarations concerned actual emergencies. The fourth concerned a seating chart.
+
+**4.8.3** An emergency ends when the Chairperson declares that it has ended. To date she has declared three endings.
+
+### § 4.9 Good Neighbour Policy
+
+**4.9.1** Residents are asked to greet one another, to return borrowed equipment, and to mention a dust drift in person before mentioning it on a form.
+
+**4.9.2** Taking a meal to a neighbour following a drift incident is not an admission of liability. The Board has checked.
+
+**4.9.3** This Policy carries no fine, form, deadline or appendix. It is the one provision of this Charter that the Board simply hopes will work.
+
 ## Part V — Governance & Board Authority
 
 ### § 5.1 Board Composition & Election
@@ -293,6 +378,50 @@ For the purposes of this Charter, the following definitions apply. Where terms a
 
 **5.4.4** The Tribunal’s decisions are final. There is no further appeal within the Moon HOA system. Residents wishing to pursue matters beyond the Tribunal are welcome to do so through whatever legal mechanisms they can locate that claim jurisdiction over the Moon. The Board wishes them the best.
 
+### § 5.5 Recusal & Removal
+
+**5.5.1** A Board member with a personal interest in a matter must recuse themselves from the vote, and is encouraged to recuse themselves from the discussion once they have made their points.
+
+**5.5.2** A recusal may be withdrawn by the same member if doing so is necessary to break a tie.
+
+**5.5.3** The Chairperson has recused herself once, from one of her two votes (§ 5.3.4).
+
+**5.5.4** A Board member other than the Chairperson may be removed on the petition of 40% of residents. No petition has reached 40%. The Chairperson may not be removed by petition, and the Board cannot think why one would be started.
+
+### § 5.6 Committees
+
+**5.6.1** The Board conducts its work through the committees below. Each is chaired by a seat on the Board rather than by a person, so that the committee will survive any change of person.
+
+| Committee | Chair | Meets | Remit |
+|---|---|---|---|
+| Architectural Review | Deputy Director of Surface Standards | Fortnightly | Structures, finishes and ornaments |
+| Aesthetic Review | At-Large Member | Quarterly | Flagged decoration (§&nbsp;3.4.3) |
+| Craterscaping | At-Large Member | Monthly | Gravel beds, regolith art and plantings, none of which are plants |
+| Legacy Equipment Preservation | Chief Albedo Officer (acting) | Monthly | Historic hardware, and letters to those who left it |
+| Telecommunications | Director of Community Relations | As required | Functional satellite dishes (§ 3.4.2) |
+| Social Events | Director of Community Relations | Monthly | The Full Moon Party and the welcome reception |
+| Audit & Finance | Treasurer | Monthly | Dues, reserves and Special Assessments |
+| Nominating | Chairperson | Annually | Elections |
+| Grievance & Ethics | Deputy Director of Surface Standards | As required | Complaints about the Board |
+
+**5.6.2** The Architectural Review Committee decides applications within four to six weeks, or eight to twelve where the applicant is also under investigation. Most applicants learn of the investigation from the wait. Its decisions may be appealed to the Tribunal.
+
+**5.6.3** The Chief Albedo Officer chairs Legacy Equipment Preservation in an acting capacity, pending a jurisdictional question that nobody has had time to ask.
+
+**5.6.4** The Association also appoints a delegate to the Lunar Inter-Sector Council, which has never convened, there being no second association. The delegate’s attendance record is perfect.
+
+### § 5.7 Grievances & Records Requests
+
+**5.7.1** A resident with a complaint concerning the Board may file Form LRA-GRIEVE-1 with the Grievance & Ethics Committee.
+
+**5.7.2** The Committee’s findings are advisory only and are, in every recorded instance to date, forwarded to the Board for a final decision by the same Board the findings concerned.
+
+**5.7.3** A resident may request any record of the Association on Form LRA-REC-1. Each request is assigned a ticket number and the status “Under Review.” There is no other status.
+
+**5.7.4** The minutes of Board meetings are available in full, less any part in which something was decided.
+
+**5.7.5** A records request may be withdrawn at any time. Residents are warmly encouraged.
+
 ## Part VI — Fees, Fines & Enforcement
 
 ### § 6.1 Annual HOA Dues
@@ -319,6 +448,13 @@ The following schedule reflects the standard fine amounts as of Revision 7 of th
 | Unapproved lawn ornament | 30 OC | Ornament must also be removed. |
 | Inflatable Martian (any size) | 100 OC | Immediate removal required. |
 | Unauthorised surface writing | 50 OC | Plus cost of lunar surface restoration. |
+| Unapproved exterior finish | 30 OC | Plus refinishing at the resident’s expense. |
+| Unshielded exterior lighting | 25 OC | Daytime as defined in § 3.8.2. |
+| Toss zone | 150 OC | Plus removal. Sofas included. |
+| Decorations out of season | 20 OC | Early and late are treated alike. |
+| Unregistered rover | 40 OC | Per vehicle. |
+| Unregistered companion organism | 25 OC | Howling charged separately. |
+| Overrunning the open floor | 10 OC | Payable on sitting down. |
 | Impersonating a Board member | 250 OC | Plus formal apology at next meeting. |
 | Attempted secession | 500 OC | And the secession will not be recognised. |
 | New monolith installation | 1,000 OC | The Board will not negotiate on this. |
@@ -346,6 +482,42 @@ The following schedule reflects the standard fine amounts as of Revision 7 of th
 **6.4.3** A Strongly Worded Letter contains the following elements: a formal salutation; a precise description of the violation; a citation of the relevant Charter section; a statement of the Board’s disappointment; a clear description of the required remediation; a deadline; and a closing line that is professionally cordial but leaves no doubt about the Board’s feelings. Every word is chosen with care.
 
 **6.4.4** Strongly Worded Letters are countersigned by all sitting Board members, including whichever one is currently serving as Keeper of the Dust Drift Ledger, even when that position is vacant, in which case the signature line reads “[Position Vacant — Intent Endorsed.]”
+
+### § 6.5 Collections
+
+**6.5.1** A balance still unpaid after the Strongly Worded Letter and review described in § 6.1.2 proceeds to a second letter on heavier paper, then to a lien on the crater (Form LRA-LIEN-1), and then to foreclosure.
+
+**6.5.2** Foreclosure has been completed exactly zero times. The Board’s confidence in the procedure is undiminished, it never having been seen to fail.
+
+**6.5.3** The oxygen supply to a property in arrears may be reduced but will never be cut off. The Board wishes residents in arrears to remain alive and reachable.
+
+**6.5.4** Correspondence that a resident has not answered is deemed to have been received, read and accepted (“Constructive Delivery”). The doctrine has not been tested anywhere but in the Board’s own minutes, where it performed well.
+
+### § 6.6 Special Assessments
+
+**6.6.1** The Board may levy a Special Assessment for a named purpose on 14 Earth days’ notice. A Special Assessment is not a fine and implies no wrongdoing, and there is therefore nothing to appeal. The Board regards this as one of its more generous features.
+
+**6.6.2** The Audit & Finance Committee reviews the reserves annually. At the last review the Moonwalk Trail reserve was 68% funded, the Community Hall 74%, and the Solar Tanning Deck 91%, through lack of use.
+
+**6.6.3** The swimming pool reserve is 11% funded. Contributions continue, on the Treasurer’s advice that the pool may return and expect it.
+
+### § 6.7 Filing a Complaint
+
+**6.7.1** A complaint about another resident is filed on Form LRA-COMP-1 (“Statement of Neighbourly Concern”), stating the section alleged, the date, and any distance in metres. “Loads” is not a distance.
+
+**6.7.2** Anonymous complaints are accepted, and are filed under the complainant’s name.
+
+**6.7.3** The Surface Assessor who attends will inspect the complainant’s property during the same visit, being already in the area.
+
+**6.7.4** A resident who complains of regolith later traced to their own property will be thanked for their vigilance and fined for the drift.
+
+### § 6.8 The Compliance Rebate
+
+**6.8.1** A resident who completes 24 consecutive months without a violation may apply for a rebate of 20 oxygen credits. The rebate was introduced on the observation that this Charter contains rather a lot of ways to be punished and comparatively few ways to be rewarded.
+
+**6.8.2** The application must attach the applicant’s compliance record, obtained by records request (§ 5.7). Rebates are paid only to residents in Good Standing, and a resident who declines to withdraw an outstanding records request is not (§ 2.5.1).
+
+**6.8.3** The Board considers the rebate scheme fully funded.
 
 ## Part VII — Amenities, Events & Community Life
 
@@ -390,6 +562,32 @@ Located in the Sector Alpha Community Hall, the Document Processing Centre provi
 - The event concludes at 23:00 UTC. Residents lingering beyond 23:15 are considered to be attending an unauthorised gathering and will receive a notice.
 
 **7.3.3** The Board genuinely enjoys the Full Moon Party and would like residents to enjoy it as well. The Board recognises that its regulations do not always create the conditions for enjoyment. The Board is working on this.
+
+### § 7.4 The Annual HOA Meeting
+
+**7.4.1** The Annual HOA Meeting (§ 7.2.1) receives the reports of the Board and its committees and fills whichever seats are available (§ 5.1.2). Attendance being mandatory, a quorum is assumed.
+
+**7.4.2** An open floor follows, at which each resident may speak for thirty seconds. Time may not be pooled, donated or carried forward. The Chairperson keeps time, and begins when the resident stands up.
+
+**7.4.3** The open floor closes at the advertised time or when the Chairperson stands up, whichever is first.
+
+**7.4.4** Ballot papers are issued at the door. On matters the Board considers settled, they are issued already completed, as a courtesy.
+
+### § 7.5 The Welcome Reception
+
+**7.5.1** Each new resident is welcomed at a reception given by the Social Events Committee, held after the Oath Ceremony (§ 2.3) so that nobody is welcomed prematurely.
+
+**7.5.2** The Welcome Packet contains Volume I of this Charter, the schedule of fines, a small pin, and one (1) apology, pre-addressed to the Board, for when it is needed.
+
+**7.5.3** The pin is identical to the pin issued to members of the Premium Compliance Programme (§ 6.1.1). The Board is not addressing this.
+
+### § 7.6 Community Awards
+
+**7.6.1** The Most Reflective Property is recognised annually. The award is decided by instrument and has nonetheless been appealed.
+
+**7.6.2** The Best Decorated Property award was discontinued after the judging was appealed to the Tribunal, which had also done the judging.
+
+**7.6.3** Recipients of an award are presented with a plaque, which requires Structural Approval (§ 3.3.1) before it may be mounted.
 
 ## Part VIII — Miscellaneous, Amendments & Severability
 
