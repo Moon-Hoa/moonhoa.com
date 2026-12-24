@@ -1,0 +1,279 @@
+# Wind | nil | There is none. It is listed first because it is pleaded first.
+There was no wind. {Cause} managed the full {b} without it.
+Wind is pleaded. The Moon has no atmosphere to speak of and the resident is asked to stop speaking of it.
+The flag nearest the scene is held out by a rod and gives no evidence of wind in {cause}.
+No wind has been recorded at any station, there being no wind and no station. {Cause} stands alone.
+The Board has considered whether {cause} was assisted by wind, and enjoyed how little time it took.
+Wind would require air. The Board has checked the area between the two properties and found only the {b} of regolith.
+The resident held up a wet finger, inside a helmet. The reading is not accepted.
+If wind had been responsible for {cause} it would have been the first wind on the Moon, and somebody would have needed to apply for it.
+# Gentle Breeze | nil | As Modifier 1, but pleaded more reasonably. Included after a resident argued that a breeze is not a wind.
+A breeze is a small wind. A small part of nothing has been deducted from the {b}, leaving {d}.
+The resident says that it was "hardly even a breeze", and on this the Board agrees completely.
+The breeze is offered as a compromise between wind and no wind. The Board does not negotiate with the vacuum.
+Nothing was gentle about {cause} except the word used in its defence.
+A breeze has been claimed on behalf of {origin}. It has been looked for with a feather, which fell straight down.
+The Board accepts that a breeze would have been pleasant. It would not have been a defence.
+Residents who feel a breeze should check the seal on their suit before writing to the Board about {cause}.
+Breeze: nil. The curtain that was said to have stirred is painted on.
+# Rain | nil | Never recorded. An umbrella is an ornament (section 3.4) and may not exceed 91.44 centimetres.
+It has not rained. It has not been about to. {Cause} took place in the dry, like everything else.
+Rain would have held the dust down, the resident argues, and it is therefore the absence of rain that is liable. The absence of rain has no registered address.
+The resident was waiting for it to rain before dealing with {cause}. The Board admires the patience and has assessed the {b}.
+No rain fell. An umbrella was produced in evidence and has been measured as an ornament.
+The plea that rain "must have washed it over" is recorded as the most hopeful received in respect of {cause}.
+Puddles: none. Gutters: decorative. The drift is assessed dry at {d}.
+Had there been rain, regolith would have become a sort of cement and {cause} a sort of kerb. There was none, and it is a drift.
+The forecast was dry. It has been the same forecast since the forecast began.
+# Fog | nil | Not a condition of the Moon. Usually a condition of the visor.
+Visibility was perfect in every direction, as it always is, and {cause} could be seen in all of them.
+The fog was inside the helmet. {Cause} was outside it.
+Fog is pleaded as a reason for not having seen the marker. The marker saw the resident.
+The Assessor wiped the resident's visor. The fog lifted and the {b} was still there.
+There can be no fog where there is no air. There can be a resident who was not looking.
+The resident could not see the boundary for fog. Three neighbours could see the resident.
+Fog has not been observed in the vicinity of {origin}, although vagueness has.
+The Board could see {cause} from its own window, on a clear day, which is what they are.
+# Snow | nil | None has fallen. There is ice in some polar craters that never see the Sun, and nobody has slipped on it in a way that helps.
+It was not snow. It was grey, it was {b} long, and it was from {origin}.
+Snow would have covered {cause}. This appears to be a wish and not a plea.
+The resident describes the material as "a light dusting". The phrase is accepted. The weather is not.
+A snow shovel was found at the scene. It moves regolith very well, and that is the finding.
+There is ice at the poles, in shadow. None of it came here to assist with {cause}.
+Snow is not known at this latitude or, in fairness, any other.
+A snowman is cited as proof of snow. It is made of regolith and has been added to the heap it came from.
+The approach was not gritted, the resident says. The approach is entirely grit, and that is the difficulty with {cause}.
+# Overcast | nil | The sky is black at midday and contains no cloud. Some residents have taken this personally.
+The sky was black, as it is at noon. It was not overcast, and {cause} was fully illuminated throughout.
+No cloud has been seen. The resident pointed to where one would have been.
+"It looked like it was going to turn" is not a measurement and does not reduce the {b}.
+Overcast conditions are said to have hidden {cause} from the resident until the letter arrived. The letter was also described as a cloud.
+The Board has looked up on the resident's behalf. It is very clear up there.
+The gloom to which the resident refers has been traced to a neighbour's Heritage Bronze exterior. It did not move {b} of regolith.
+A cloud requires water, air and height. The resident of {origin} was able to supply only the height.
+Cloud cover: none. Other cover: attempted.
+# Humidity | nil | Zero. It was zero yesterday.
+Humidity was zero. The Board mentions it only because the resident did.
+It was, says the resident, "close". The nearest thing to {cause} was a boundary, and it was indeed close.
+Damp regolith would have clumped. This regolith did not clump. It travelled {b}.
+The hygrometer read nothing and has done so for its entire career.
+The resident felt that the air was heavy. There is no air. What was heavy was {cause}.
+Mugginess is a condition of the suit and is a matter for the resident's own filters.
+The dryness of the conditions has been considered in mitigation of {cause}. They were equally dry next door, where nothing drifted.
+A dehumidifier was running at the time. The Board does not know why either.
+# Thunder | nil | Requires air, both to happen and to be heard. Enquiries about rumbling should be made of the neighbours.
+Thunder was heard. It could not have been. The Board has asked what was.
+There was no thunder and no lightning, and {cause} cannot be described as having been startled.
+The bang that the resident reports made no sound, and was {cause} arriving.
+Thunder is pleaded in the alternative to a moonquake, and neither has been seen with the other.
+The Noise Ordinance applies to thunder. No thunder has been cited, which the Board takes as proof that there has been none.
+The resident hid under a table during the supposed storm and so did not see {cause}. The table did, and is no longer level.
+A storm is said to have been "building". So was the resident, without approval.
+The Board listened for thunder near {origin} for the statutory interval. It heard the Board.
+# Solar Wind | nil | The only wind available. It is a thin stream of charged particles from the Sun and has never lifted a doormat.
+The solar wind was blowing, as it always is. It is made of charged particles and did not carry a broom.
+At last, a wind. It moves at hundreds of kilometres per second and has almost nothing in it, much like the plea.
+The solar wind reached {origin} and every other property at the same time. Only one of them produced {cause}.
+The resident is correct that there is a solar wind, and is thanked for the lecture. The drift is {d}.
+Solar wind can weather regolith, slowly darkening it over a great many years. {Cause} was quicker.
+The Board put out a sock. The solar wind did not fill it. The {b} has been left with {origin}.
+Credit is given for the existence of this one. No reduction follows from it.
+The Sun has been considered as a respondent in {cause}. It is outside the 50 kilometres.
+# Solar Flare | +10 | Residents are advised to shelter indoors. The dust is unsupervised for the duration. Add 0.10 metres.
+A flare was in progress and everybody sensible was indoors. {Cause} went unsupervised, and 0.10 metres is added for that.
+The resident ran for shelter through the evidence, adding 0.10 metres to the {b} and bringing it to {d}.
+Sheltering from a flare is commended. The hurry has been measured at 0.10 metres.
+The flare did nothing to the regolith. The resident, on the way in, did 0.10 metres more to it.
+Radiation is an excuse for being indoors and not for {cause}. Add 0.10 metres for the door having been slammed.
+With {b} already on the ground, the resident chose safety. The Board would have done the same and would also have been charged the 0.10 metres.
+A flare is a good reason to leave {cause} unattended. It is exactly 0.10 metres' worth of good reason, and the total is {d}.
+The resident sat out the flare with a book. Nobody sat out with the regolith, which came to {d}.
+# Micrometeoroid Fall | +10 | A constant fine rain of very small rocks, and the only thing here that falls out of the sky. Add 0.10 metres.
+Small rocks fell, as they have for four billion years. They account for 0.10 metres and {cause} for the rest.
+Micrometeoroids stirred the edge of the drift and lengthened it by 0.10 metres. They did not start it.
+The resident may have 0.10 metres of sky. The remaining {b} came from {origin}.
+Impact pits were found in the drift, and so it was lying there when they arrived. Assessed at {d}.
+None of the arrivals gave notice under section 4.2.2. The pattering added 0.10 metres to {cause} and would have been charming on a roof.
+Add 0.10 metres for falling objects. The Board regrets that they fell on the resident's side of the argument and not in its favour.
+The micrometeoroids were already falling when {cause} began, and should have been allowed for. They now have been, at 0.10 metres.
+A fresh fall was recorded. It increased the {b} to {d} and improved the texture.
+# Shallow Moonquake | x1.5 | Uncommon and sometimes strong, with the Moon left ringing for some minutes. Multiply by one and a half.
+The ground shook. {Cause} went half as far again, from {b} to {d}, and then everything went on trembling out of habit.
+A shallow quake is accepted. It multiplies the drift by one and a half. The resident had expected it to divide.
+The Moon shook for some minutes, being dry and stiff and slow to let things go. {Cause} was carried to {d}.
+The quake has a real entry in a real log, which is a refreshing thing to see in a file about {cause}. Factor: one and a half.
+The quake happened to {origin} and also to the neighbours, whose regolith held its nerve. Half as much again.
+It is agreed that the earth moved, although it was not the Earth. {b} became {d}.
+Loose regolith goes further in a quake. The Board's concern is with why it was loose.
+An honest quake. It turns {b} into {d} and the resident into someone who should have raked beforehand.
+# Deep Moonquake | nil | Monthly, faint, and more than 700 kilometres down, following the pull of the Earth. Felt by instruments.
+The quake was at a depth of over 700 kilometres and was not aiming at {origin}.
+Deep quakes come and go with the pull of the Earth, about once a month, and never strongly enough to help anybody. The {b} stands.
+The resident says that they felt it. Only instruments felt it, and the instruments did not mention {cause}.
+A deep moonquake occurred, politely, a very long way down. {Cause} occurred at the surface.
+It would take a great many deep moonquakes to shift {b} of regolith, and one resident.
+The tides of the Earth raise deep moonquakes. The Earth is outside the jurisdiction, and has not offered to pay for {cause}.
+Nothing in the seismic record distinguishes this hour from the hour before. The regolith does.
+The resident blames a tremor at a depth well below the limits of the property. The Board blames the property.
+# Midday Heat | nil | About 120 degrees Celsius near the equator. The dust does not mind.
+It was some 120 degrees. The regolith expanded by an amount smaller than the pencil line used to record {cause}.
+Too hot to sweep, the resident says. It will be too hot for about another week, so the Board has not waited.
+Heat haze needs air. The {b} did not shimmer. It lay there.
+Heat is known to make tempers rise, though not regolith. The drift is unchanged at {d}.
+Shade was available behind the marker. This explains why the resident was leaning on it and does not explain {cause}.
+The resident wishes the heat to be taken into account. It has been written down next to the {b}.
+The conditions were trying. So was {cause}.
+Other residents worked through the same noon without {cause}, or had the consideration to be asleep.
+# Midnight Cold | nil | About 130 degrees below zero near the equator, for a fortnight. No allowance is made for shivering.
+It was 130 degrees below zero, and the regolith was in no hurry. {Cause} was.
+Shivering is pleaded. Shivering accounts for very little regolith unless one is holding a shovel, and one was.
+The cold came on slowly, over a week. There was time to finish with {cause} and put things away.
+Frost cannot form without vapour, so what glittered on the {b} was glass, which is how regolith is.
+The resident kept moving to stay warm. The drift shows where.
+Cold air sinks, the resident notes. There was none, and it did not carry {cause} with it.
+Everything contracts in the cold with the exception of this file.
+A cold night is not unusual. It is every night. {Origin} has had since 1973 to buy a coat.
+# Sunrise | +5 | As day meets night, fine dust may carry a charge and lift slightly. The evidence is modest and so is the allowance. Add 0.05 metres.
+The line between night and day passed over, and some dust may have risen to greet it. Add 0.05 metres for the possibility.
+Sunrise takes about an hour from first edge to full disc. The resident watched all of it and did not once look down at {cause}.
+Static at the terminator is allowed 0.05 metres. The resident had asked for the whole {b}.
+A little charged dust is thought to stir at dawn. The Board has allowed for 0.05 metres of thought.
+The view was remarkable. The drift was {b} before it and {d} after it.
+At first light the shadow of the drift was some forty times as long as the drift is high. The neighbour has complained of the shadow. The Board has measured the drift, at {d}.
+It was dawn, which happens once in 708.7 hours, and {cause} chose it. The usual 0.05 metres is added for static.
+Sunrise adds 0.05 metres and shows up everything else. {Cause} looks worse in this light.
+# Earthshine | nil | Sunlight reflected from the Earth. It has no weight and one opinion.
+The scene was lit by the Earth, which saw everything and pushed nothing.
+Light does press on things, very slightly. The Board has calculated how much of {cause} this explains and has put the pencil down.
+Earthshine is brighter here than moonlight is there. There was light enough to see where {origin} ended.
+By the light of the Earth the drift looked blue and rather beautiful. It is {b} either way.
+The resident says that they swept by earthshine for the romance of it. Section 6.2 makes no allowance for romance.
+{Cause} took place in full view of a planet.
+The reflected light of an entire planet fell on the {b} and did not reduce it.
+Earthshine is not a condition affecting regolith. It has been known to affect residents, who go out and look up and walk into {cause}.
+# Full Earth | nil | The Earth is at its brightest and best attended. Distance is unaffected. Embarrassment is not assessed.
+The Earth was full, and half of it was therefore in a position to see {cause}.
+Drift under a full Earth is the same length as any other, though it feels longer to the Board.
+A full Earth is not a mitigating circumstance. It is an audience.
+The Oath contains the words "I acknowledge that Earth can see me". The Board draws the attention of {origin} to the word "can".
+Several billion people were facing this way. No complaint has come from any of them about {cause}, and the Board does not intend to wait for one.
+The Board had hoped that the neighbourhood would look its best. There was {b} of something in the way.
+A resident on Earth would need an extraordinary telescope to see {cause}. The Board does not wish to encourage one.
+Howling was reported at the same hour. It is unrelated, was out of tune, and is a matter for Volume II.
+# New Earth | nil | The Earth's dark side is toward us. Nobody is looking. The Board is looking.
+The Earth was dark. This is when residents of a certain kind consider that it does not count.
+Nobody on Earth could have seen {cause}, as the resident pointed out before being asked.
+The regolith moved {b} whether or not it was being watched. The Board finds this reassuring about regolith.
+There was no earthlight. The Assessor used a torch and found all {b}, and also the resident, standing very still.
+A drift that cannot be seen from Earth can still be seen from next door, where it is.
+The timing has been noted. It alters nothing in the assessment of {cause} and something in the Board's opinion.
+The Earth is "new" once a lunar day. {Cause} is not the first thing to have been scheduled for it.
+Darkness on Earth does not amount to privacy for {origin}.
+# Eclipse | nil | The Earth passes in front of the Sun. The light goes red, the ground cools quickly and everybody comes outside to stand on things.
+The Sun went behind the Earth, everything turned red, and for some hours {cause} was the colour of Mars. It has been assessed as grey.
+An eclipse is an astronomical event. {Cause} is a domestic one.
+The temperature fell sharply and the resident's standards with it. No allowance is made for either.
+Every sunset on Earth was visible at the same moment, in a ring. The Assessor asks that somebody else measure {cause} next time.
+The red light is not a warning light. It would have been a good moment to treat it as one.
+Residents had been told of the eclipse well in advance. They were also told about dust.
+The resident was looking up, as was everybody. {Cause} proceeded for {b} without a single witness, and has been assessed on its own testimony.
+The eclipse ended. The drift did not.
+# Prolonged Daylight | half | The drift accumulated over two lunar days. The threshold is per lunar day (section 3.2.2), so the distance is halved.
+The {b} built up over two lunar days, and the threshold is for one. Half is assessed: {d}.
+Taken over two lunar days, {cause} comes to {d} in each. The other half has been noted in pencil.
+The resident has read section 3.2.2 with care and is entitled to have {b} divided by two. The Board had hoped nobody would.
+Two lunar days are about 59 Earth days. {Cause} was slow, and slowness is worth half.
+It is the rate that counts and not the heap. {b} over two lunar days is {d} a day.
+Half of the {b} belongs to the previous lunar day, for which the books are closed.
+Daylight went on for some time and so did {cause}. The distance is divided between two lunar days and the blame is not divided at all.
+The complaint was made late, by a neighbour who had been hoping it would stop. This halves the drift, and has taught the neighbour something.
+# Rocket Exhaust | x2 | The nearest thing the Moon has to a gust. It has a registered owner. Multiply by two.
+A craft came down nearby and {cause} was blown to twice its length. That is the nearest thing to weather in this volume.
+Exhaust doubled the drift from {b} to {d}. The pilot will be written to separately and the regolith is still from {origin}.
+Without air to slow it, blown regolith goes a long way in a flat line. The factor of two is thought by the Assessor to be polite.
+The resident calls it a gust. It had four engines and a call sign. The drift is doubled.
+Loose regolith should be secured before a landing. {Cause} was not, and has been doubled.
+Twice {b} is {d}. The craft has apologised by radio and the sum has not changed.
+The craft's thrust was in low-scatter mode. This is low scatter. High scatter is in Division 3.
+A passing rocket made {cause} twice what it was, much as a passing remark can.
+# Passing Rover | +20 | A local front, moving in from the left. Add 0.20 metres.
+A rover went by and took {cause} 0.20 metres further with it. The driver was only passing.
+The tyre marks run over the drift and out of the other side, with 0.20 metres of it.
+Add 0.20 metres for the rover. Its driver has a file of his own in Division 2.
+The rover slowed to look at {cause}, which is how it came to spread it.
+It was {b} until somebody drove through it, and {d} after they had reversed to see what they had driven through.
+The rover contributed 0.20 metres and a wave. The wave was friendly.
+A front moved through at about eight kilometres per hour, indicating left. The drift is extended to {d}.
+The driver swerved to avoid {cause} and succeeded in extending it by 0.20 metres.
+# Sweeping Next Door | +15 | Prevailing westerlies, or easterlies, depending on the neighbour. Add 0.15 metres.
+The neighbour was sweeping at the same time, in the other direction, with feeling. Add 0.15 metres.
+Of the total, 0.15 metres was swept in by the person complaining about it. It is still counted. They have been looked at.
+Two brooms were at work. {Cause} supplied {b}, and helpfulness supplied the rest.
+A neighbour's broom brings the distance to {d}. The neighbour says that they were only putting it back.
+Sweeping was in progress on both sides of the marker, in silence, without eye contact. Add 0.15 metres.
+The allowance of 0.15 metres is for ordinary sweeping. What was going on next door to {origin} may have been a message.
+Some of the regolith has now crossed the line three times. It is charged once, at {d}, as the Board is not unreasonable.
+The neighbour "gave it a bit of a push". The bit was 0.15 metres and the push has been noted.
+# Howling | nil | Sound does not travel here. The Board is aware of this and has inspected for vibration regardless.
+Howling was in progress. It moved the Assessor and did not move the regolith.
+Sound cannot carry in a vacuum and cannot carry dust in one either. {Cause} was unaccompanied.
+The howling was within permitted hours, the dust was not within permitted distances, and only one of them is before this Appendix.
+The resident says that {cause} was shaken loose by next door's howling. Next door says that it was a hum.
+A long howl was recorded at the time, directed at the Earth. It may have been about {cause}.
+Vibration through the ground was looked for and found to be the Assessor's own foot.
+The Board reminds residents that howling at dust is howling at the void, and is subject to the usual hours.
+The howl lasted eleven seconds. The drift has lasted rather longer.
+# Community Event | +25 | Footfall within one kilometre. Attendance was mandatory. Add 0.25 metres.
+An event was held nearby and the whole neighbourhood walked home over {cause}. Add 0.25 metres.
+Attendance was compulsory, and so the additional 0.25 metres was too.
+The regolith was carried on a great many boots for 0.25 metres altogether, or by one pair for the whole of it. Accounts differ.
+It was {b} when the doors opened and {d} when the last guest had been asked to leave.
+Everybody was at the event, including the resident, who had been told to come. The Board sees the point being made and adds 0.25 metres.
+A path had formed by the end of the evening. It goes through {cause} and adds 0.25 metres to it.
+The event was a success. It will be remembered at {origin} as {d}.
+Add 0.25 metres for footfall. The Director of Community Relations has asked that it be described as "turnout".
+# One-Sixth Gravity | nil | Constant, and already present in every measurement. It may not be claimed as though it had come on suddenly.
+Gravity was one-sixth of the Earth's, as it was on the day the resident moved in.
+Things go further here. This is known, and is why {cause} should have been aimed.
+Low gravity is included in the {b} already. The resident may not have it twice.
+On Earth, the resident argues, {cause} would have been a sixth of the size. On Earth it would have been somebody else's department.
+Gravity has been consistent throughout and is the only party to {cause} of which that can be said.
+A dropped object takes about two and a half times as long to land as it would on Earth. This is offered as an excuse. It is in fact a warning.
+The regolith weighed one-sixth of what the resident is used to. The fine weighs the same.
+The resident has lived in low gravity for long enough to know where {b} of regolith ends up.
+# Climate | nil | The long-term average of the weather. The long-term average of nothing has been calculated twice.
+The resident says that it is not the weather but the climate. The Board has averaged both.
+Conditions have been the same here for a very long time. {Cause} is new.
+It never used to drift like this, says the resident, who has lived here for eight months.
+The climate was examined for a trend. The trend is residents.
+General climatic conditions cannot be fined. {Origin} can.
+Over thirty years the average wind was zero, the average rain was zero and the average excuse was longer than this.
+Climate is a pattern. So is {cause}, by the look of the file.
+The Board accepts that things are not what they were. They were {b} shorter.
+# Perfect Calm | nil | Still conditions. The most serious modifier in this Appendix, as it leaves only the resident.
+Conditions were perfectly still. This is the worst thing that can be said about {cause}.
+Nothing was moving anywhere except {cause}, and it moved {b}.
+It was calm. It was so calm that the resident could be heard thinking of a reason.
+No weather, no quake, no craft, no neighbour. The Board invites {origin} to consider who that leaves.
+In perfect calm a drift of {b} speaks for itself, and has been asked to sign.
+The calm lasted throughout {cause} and for some time after the letter was opened.
+A still day. The regolith would have stayed where it was for a million years if left alone, and it was not left alone.
+Calm conditions remove thirty excuses at once. The one that remains is calm conditions.
+# Unseasonable | nil | Unusual for the time of year. The Moon hardly has times of year. The Board is keeping this one under observation.
+Unusual for the time of year, the resident says. The Moon's axis is tilted by about a degree and a half, and there is no time of year.
+The conditions were described as "strange for December". They were identical in June.
+The Board asked which season the resident had in mind. The resident said "the usual one".
+{Cause} is said to have come early this year. It has not been invited for any part of it.
+Seasonal drift is not recognised. Seasonal decorations are, for 14 days either side of a point nobody can look up.
+It was unseasonably calm, dark or bright, according to three statements by the same resident. The drift is {d} in all of them.
+If this was unseasonable, the Board would be interested to see what {origin} does in season.
+The resident had put the broom away for the winter. It is {b} from where the winter would have been.
+# Change in the Weather | -20 | The resident reports that it has since improved. Regolith recovered before the inspection is allowed at up to 0.20 metres. Subtract 0.20 metres.
+It has improved since, the resident says, with a broom behind their back. Deduct {D}.
+Some of it was taken back before the Assessor arrived, and {D} is allowed for the effort. The remainder is {d}.
+The weather did not change. The resident did, and the Board would like to encourage it by {D}.
+Fresh sweeping was found at the edge of {cause}. The Board has pretended not to know whose it was and has taken off {D}.
+By the time of the inspection things had brightened up considerably, as had the resident. {b} is reduced to {d}.
+There has been a turn for the better. It is worth {D} and is the only thing in this Appendix that is worth anything to the respondent.
+The drift is retreating. It is being followed, at a respectful distance, with a tape measure, and now stands at {d}.
+The recovery of {D} is noted and appreciated. The Board does not say this often and has checked how it is spelled.

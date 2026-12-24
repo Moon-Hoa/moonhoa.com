@@ -1,0 +1,16 @@
+/* Schedule of Forms (/forms/) only. */
+.form-group{margin-top:44px}
+.form-group>p{color:var(--muted);margin-top:6px}
+.register{list-style:none;margin-top:16px;border-top:3px double var(--green)}
+.register li{display:grid;grid-template-columns:11.5rem 1fr auto;gap:4px 20px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.register .no{font-weight:700;color:var(--green);padding-top:1px}
+.register h3{font-size:1.1rem}
+.register p{font-size:.92rem;margin-top:4px}
+.register .where{color:var(--muted);font-size:.82rem}
+.register .btn{padding:8px 14px;white-space:nowrap}
+.form-notes{margin-block:48px 64px}
+.form-notes h2{font-size:1.25rem}
+.form-notes>p,.form-notes>ul{margin-top:10px}
+.form-notes ul{padding-left:22px}
+.form-notes li+li{margin-top:8px}
+@media (max-width:700px){.register li{grid-template-columns:1fr;gap:6px}.register .btn{justify-self:start;margin-top:6px}}

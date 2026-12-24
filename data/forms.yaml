@@ -1,0 +1,812 @@
+# Every form cited in the Charter. One entry per form.
+# The /forms/ page reads this file, and scripts/forms/build.py turns each entry into static/forms/<id>.pdf.
+# After changing anything here, run the script (see its header) and look at the result.
+#
+# Entry: id, title, group, cite (sections), blurb (register line), how (instructions),
+#        rev (revision line), office (entries in the office box), sheets (one list of blocks per printed page).
+#        board: true prints the parody line at the top as well. fee: prints the Oxygen Credits line.
+# Blocks: part, text, prose, row, check, table, draw, decl, notice, cut, slip. Fields in `row` and `table` number themselves;
+#        some labels refer to other fields by number, so recount if you add one.
+# Field: l label, h hint, w relative width, v pre-printed value, u unit, o tick options, lines ruled lines, draw diagram, space blank height in inches.
+
+craters: [Alphonsus, Archimedes, Aristarchus, Aristoteles, Billy, Bullialdus, Clavius, Copernicus, Eratosthenes, Gassendi, Grimaldi, Kepler, Langrenus, Petavius, Plato, Posidonius, Proclus, Ptolemaeus, Theophilus, Tycho]
+
+groups:
+  - id: residency
+    title: Arriving, staying and leaving
+    note: Membership of the Association is automatic. Residency is not. Leaving takes 90 days.
+  - id: building
+    title: Building, altering and expressing
+    note: File before you begin. The word “before” has caused difficulty.
+  - id: landing
+    title: Landing and parking
+    note: All times are UTC, including the ones that are inconvenient.
+  - id: board
+    title: Complaints, records and requests of the Board
+    note: The Board reads everything it receives, with the exception of email.
+  - id: issued
+    title: Forms issued to you
+    note: These are completed by the Board. Blank copies are supplied so that residents know what to look forward to.
+
+forms:
+
+  # ---------- Residency ----------
+  - id: LRA-001-E
+    title: Are You Ready for the Moon?
+    group: residency
+    cite: ["2.1"]
+    kind: Pamphlet and self-assessment
+    blurb: Three possible scores, all leading to the same form.
+    how: Read this pamphlet before applying. It is available at the front office, during hours that have not been officially specified. The pamphlet is not able to say when the pamphlet may be collected.
+    rev: "Rev. 7. Return to rack."
+    sheets:
+      - - prose:
+            - h: What the Moon offers
+              p:
+                - Around 354 hours of continuous daylight, followed by the other thing. A quiet, orderly neighbourhood with an uninterrupted view of Earth, provided nobody next door has built anything.
+                - Gravity is one-sixth of what you are used to. The number of forms is not.
+            - h: What the Moon expects
+              p:
+                - A surface reflectivity of at least twelve per cent, at all times. This is the minimum. The Board would prefer higher (§ 3.1.1).
+                - Your dust, on your side of the marker. Migration of more than 0.3 metres in a single lunar day is a violation, and it will not matter who started it (§ 3.2.2).
+                - Your attendance. Several community events are mandatory. Shyness has been considered and is not an exemption (§ 7.3.1).
+            - h: What to bring
+              p:
+                - A broom. The Association does not supply brooms (§ 7.2.1).
+                - A helmet and suit. The Association accepts no responsibility for residents who regard these as optional (§ 7.1).
+                - No more than one inflatable ornament, which may not be a Martian. If you are unsure whether it is a Martian, it is a Martian.
+            - h: What to leave behind
+              p:
+                - New monoliths. Moats. Any plan that involves the phrase “and then we light it”.
+                - The expectation of a reply. Email to the Board is routed to its spam folder. This is not a malfunction (§ 2.1.2).
+            - h: Frequently asked questions
+              p:
+                - "**Is there a swimming pool?** The Association maintains one swimming pool. Its location is being handled."
+                - "**Can sound travel on the Moon?** No. Please keep it down (§ 4.1.1)."
+                - "**Who is in charge?** The Board. The Chairperson’s hand counts for two. This is not in question (§ 5.3.4)."
+                - "**What if I change my mind?** File Form LRA-199 no fewer than 90 Earth days before you do."
+        - part: Figure 1. Albedo, for applicants who learn visually
+        - row: [{draw: albedo}]
+        - notice: Residents who have read this far are ahead of most residents.
+      - - part: Self-assessment
+        - row: [{l: Name or nickname, h: nickname preferred, w: 3}, {l: Crater you have in mind, w: 2}, {l: Date, h: UTC, w: 2}]
+        - row: [{l: Estimated personal albedo, u: "%", w: 2}, {l: Things you own that are inflatable, w: 4}]
+        - row: [{l: What you intend to do about your dust, lines: 3}]
+        - table:
+            l: Tick one box per line. Tick firmly.
+            cols: [{h: Statement, w: 6}, {h: "Yes", w: 1, box: true}, {h: "No", w: 1, box: true}, {h: I would rather discuss it, w: 1.6, box: true}]
+            fill:
+              - [I have read the table of contents.]
+              - [I can be seen from Earth and am at peace with it.]
+              - [I can remain below 36 inches in my choice of ornament.]
+              - [I understand that my email goes to spam and that this is not a malfunction.]
+              - [I own a broom.]
+        - prose:
+            - h: How to score
+              p:
+                - "**Mostly “Yes”.** You may be ready. File Form LRA-042-A."
+                - "**Mostly “No”.** You may be ready. File Form LRA-042-A, with more remorse."
+                - "**Mostly “I would rather discuss it”.** The Board would not. File Form LRA-042-A."
+        - decl: I have read this pamphlet, or have held it.
+    office:
+      - {l: Pamphlet returned to rack, o: ["Yes", "No"]}
+      - {l: Rack capacity, v: One (1)}
+
+  - id: LRA-042-A
+    title: Application for Lunar Residential Admission
+    group: residency
+    cite: ["2.2"]
+    kind: Application
+    blurb: The front door. The reason for the decision is printed in advance.
+    how: Complete all fields and attach items (a) to (e). Processing time is at the Board’s convenience. This is not a legally meaningful timeframe, and that is intentional.
+    fee: 40 OC, non-refundable
+    see: Successful applicants, and the impatient, may obtain a certificate at moonhoa.com/certificate
+    sheets:
+      - - part: Part A. The applicant and the crater
+        - row: [{l: Name or nickname, h: nickname preferred, w: 3}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Applicant type, o: [Individual, Corporation, Consortium, "Sentient entity (specify): ________________"]}]
+        - row: [{l: Crater applied for, h: One only. The Board has noticed people ticking two., craters: true}]
+        - row: [{l: Certified albedo of property, u: "%", w: 2}, {l: Nickname of assessor, h: "approved assessors: Appendix B, Vol. III", w: 3}]
+        - row: [{l: Prior lunar or Martian property held, lines: 2, w: 1}, {l: Outstanding dust drift citations, h: “none that I know of” is one, lines: 2, w: 1}]
+        - part: Part B. Attachments
+        - check:
+            l: Tick when attached. An item that is on its way is not attached.
+            cols: 1
+            o:
+              - (a) Form LRA-042-B, including the question about the Regolith Incident
+              - (b) Certified albedo assessment of the intended property
+              - (c) Application fee of 40 oxygen credits, non-refundable, including in the event of regret
+              - (d) Personal statement of no more than 500 words (field 9, overleaf)
+              - (e) Three character references, none of whom is applying at the same time (field 10, overleaf)
+        - text: Properties assessed below 8% albedo will be declined without appeal (§ 2.1.2). Applicants in this position may wish to stop here and save the Board the ink.
+      - - part: Part C. Personal statement
+        - row: [{l: "Why you wish to live on the Moon, and what you intend to do about your dust", h: 500 words. The Board stops reading at 500., lines: 8}]
+        - part: Part D. Character
+        - table:
+            l: Three character references
+            h: Nicknames only.
+            cols: [{h: Nickname, w: 2}, {h: Known you since, w: 1.3}, {h: "How do they know about your dust?", w: 4}]
+            rows: 3
+        - decl: I have read at least the table of contents and Section 2.1. I acknowledge that my email will be routed to spam. I understand that the Board may decline this application for reasons it need not disclose, explain or defend.
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not your signature"}]
+        - text: You may appeal. The Tribunal is not expected to overturn the decision. That expectation has historically been accurate (§ 2.2.3).
+    office:
+      - {l: Albedo, o: [12% or above, "8% to 12%: conversation required", "Below 8%: declined without appeal"], w: 2}
+      - {l: Decision, o: [Approved, Declined, Convenient time not yet identified], w: 2}
+      - {l: Reason for decision, v: Not required (§ 2.1.3), w: 2}
+
+  - id: LRA-042-B
+    title: Supplementary Personal Disclosure
+    group: residency
+    cite: ["2.2", "2.1"]
+    kind: Attachment to LRA-042-A
+    blurb: Concerns the events of 1971. Remorse is requested in three separate boxes.
+    how: Attach to Form LRA-042-A. Despite the title, disclose nothing personal. Disclose the Incident.
+    sheets:
+      - - row: [{l: Name or nickname, h: nickname preferred, w: 3}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: "Where were you during the Great Regolith Incident of 1971?", lines: 2}]
+        - row: [{l: "If you had not yet been born, explain why this should be considered", lines: 2}]
+        - check:
+            l: Choose one. The Board has already chosen one for you and will compare.
+            cols: 2
+            o: [I was not involved., I was involved and am sorry., I was not involved and am sorry., I had a view of Earth at the time and it was a very important moment.]
+        - part: Expressions of remorse (compulsory if involved; advisable otherwise)
+        - row: [{l: "Remorse, first", h: written, lines: 2}]
+        - row: [{l: "Remorse, second", h: with feeling, lines: 2}]
+        - row: [{l: "Remorse, third", h: must differ from the first and second, lines: 2}]
+        - decl: My remorse is genuine, is written, and has been expressed no fewer than three times (§ 2.1.2).
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Remorse 1, o: [Accepted, Noted]}
+      - {l: Remorse 2, o: [Accepted, Noted]}
+      - {l: Remorse 3, o: [Accepted, Excessive]}
+
+  - id: LRA-199
+    title: Notice of Intended Property Transfer
+    group: residency
+    cite: ["2.4"]
+    kind: Notice
+    blurb: File 90 Earth days ahead. The Board will acknowledge receipt, though not soon.
+    how: File no fewer than 90 Earth days before the transfer. The Board will acknowledge receipt of this form. It will not do so promptly.
+    sheets:
+      - - part: Part A. The parties
+        - row: [{l: Name or nickname of present owner, w: 3}, {l: Crater, w: 2}]
+        - row: [{l: Nickname of new owner, w: 3}, {l: How they seemed, w: 2}]
+        - part: Part B. The calendar
+        - row: [{l: Intended date of transfer, h: UTC}, {l: Today’s date, h: UTC}, {l: "Field 5 minus field 6", u: Earth days, h: "if under 90, return to field 5"}]
+        - part: Part C. What is being conveyed
+        - row: [{l: "Dust, north side", u: metres}, {l: "Dust, south side", u: metres}, {l: "Dust, east side", u: metres}, {l: "Dust, west side", u: metres}]
+        - row: [{l: Monoliths conveyed, o: [None, "One, pre-existing"], w: 2}, {l: Ornaments the new owner has been warned about, lines: 2, w: 3}]
+        - check:
+            l: Disclosures. Tick all three. The Board is not asking whether they are true.
+            cols: 1
+            o: [The boundary markers are where the Board left them., The new owner has been told about the pool., The new owner has been told that residency must be applied for separately (Form LRA-042-A).]
+        - decl: "I understand that my dust is my responsibility until the transfer, and that opinions may differ afterwards."
+        - row: [{l: Mark of present owner, h: not your signature}, {l: Mark of new owner, h: nor yours}]
+    office:
+      - {l: Receipt acknowledged on}
+      - {l: Receipt confirmed on, v: In due course}
+
+  - id: LRA-200-S
+    title: Sublet Registration
+    group: residency
+    cite: ["2.4"]
+    kind: Registration
+    blurb: For guests who were only staying temporarily.
+    how: Maximum term, six lunar cycles. Anyone who has been staying “just temporarily” for more than one lunar cycle is already a Resident (§ 1.4), and should be registered with less enthusiasm and more speed.
+    fee: 15 OC deposit
+    sheets:
+      - - part: Part A. The arrangement
+        - row: [{l: Name or nickname of primary resident, w: 3}, {l: Crater, w: 2}]
+        - row: [{l: Nickname of sub-tenant, w: 3}, {l: Start of sublet, h: UTC, w: 2}]
+        - row: [{l: Lunar cycles requested, h: tick one, o: ["1", "2", "3", "4", "5", "6"], w: 3}, {l: "Their spacecraft, if any", w: 2}]
+        - row: [{l: How long they had been there before you filled this in, h: The Board will ask next door., lines: 2}]
+        - row: [{l: What they said when they arrived, h: in particular any use of the word “couple”, lines: 2}]
+        - check:
+            l: "Consent of the sub-tenant, in the order in which it is usually obtained"
+            cols: 1
+            o: [The sub-tenant has been informed of all Charter obligations., The sub-tenant has agreed to them., The sub-tenant has stopped asking about them.]
+        - decl: "I remain fully liable for the violations of my sub-tenant, their guests and their spacecraft."
+        - row: [{l: Mark of primary resident, h: not your signature}, {l: Mark of sub-tenant, h: "a smudge will do, and may already be present"}]
+    office:
+      - {l: "Deposit, 15 OC", o: [Received, Expected, Regretted]}
+      - {l: “Temporarily” defined as}
+
+  # ---------- Building ----------
+  - id: LRA-300-STR
+    title: Structural Approval
+    group: building
+    cite: ["3.3", "5.6"]
+    kind: Application
+    blurb: Drawings, a site plan, and a written explanation of why. Then a second one.
+    how: File before building. Allow four to six weeks, or eight to twelve if you are also under investigation. If you have heard nothing after six weeks, you may draw your own conclusion.
+    sheets:
+      - - part: Part A. The structure
+        - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Structure, h: what you call it, w: 3}, {l: Height, u: metres, w: 1.4}, {l: "Longest shadow, and on whom", w: 3}]
+        - check:
+            l: Nature of the structure
+            cols: 2
+            o: [This is a new structure., "This was a temporary structure (retroactive, § 3.3.2).", This is a parked rover (§ 4.6.2)., This is the cover on a parked rover., This is a plaque (§ 7.6.3)., This is not a moat.]
+        - row: [{l: Finish, h: one of the six approved colours. Read § 3.1 before choosing the sixth., o: [Regolith Grey, Reflective White, Tranquility Beige, Highland Tan, Crisium Slate, Heritage Bronze]}]
+        - row: [{l: Architectural drawing, h: to a scale of your choosing. State which way is up., draw: graph}]
+      - - part: Part B. The site and the reason
+        - row: [{l: Site plan, h: "show boundary markers where the Board put them, not where they should be", draw: site}]
+        - row: [{l: Written explanation of why the structure is necessary, h: "“Nice to have” is not a load-bearing argument.", lines: 6}]
+        - row: [{l: Written explanation of why the explanation in field 10 should be believed, lines: 2}]
+        - decl: It is not a launch facility and could not reasonably be interpreted as one.
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Architectural Review Committee, o: [Approved, Declined]}
+      - {l: Applicant under investigation, o: ["Yes", Not yet]}
+      - {l: Appeal, v: "Tribunal, 14 Earth days"}
+
+  - id: LRA-301-TMP
+    title: Temporary Structure Notification
+    group: building
+    cite: ["3.3"]
+    kind: Notification
+    blurb: Thirty small boxes and a consequence.
+    how: For structures intended to stand for fewer than 30 Earth days. After more than 30 the structure is permanent, and in the Board’s view always was. File Form LRA-300-STR.
+    sheets:
+      - - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}]
+        - row: [{l: Structure, h: what it is, w: 3}, {l: What it was going to be, w: 2}]
+        - row: [{l: Date erected, h: UTC}, {l: Date of removal, h: intended}, {l: Date of removal, h: actual}]
+        - row: [{l: Daily record, h: Cross off one box per Earth day. Do not cross off several at once to catch up., draw: tally}]
+        - check:
+            l: Nature of the temporariness
+            cols: 1
+            o: [It is temporary., {t: It is temporary in the sense that everything is., s: not accepted}]
+        - row: [{l: "Reason it is still there, if it is still there", lines: 2}]
+        - decl: I intend to remove it. I have intended this throughout.
+        - row: [{l: Mark of resident, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Structure stood fewer than 30 days, o: [Noted]}
+      - {l: Structure stood more than 30 days, o: [LRA-300-STR]}
+      - {l: Structure stood 30 days exactly, v: "Unclassified (§ 3.3.4)"}
+
+  - id: LRA-442
+    title: Application for a Variance
+    group: building
+    cite: ["3.3", "4.6", "5.2"]
+    kind: Application
+    blurb: Permission to do what the Charter forbids, once you have agreed with it.
+    how: One Variance per form. A Variance is an exception to the Charter, granted under the Charter. Applying is not permission. Neither is waiting.
+    sheets:
+      - - part: Part A. The proposal
+        - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: What you want to do, h: plainly, lines: 3}]
+        - row: [{l: Sketch of the proposal, h: "Include the neighbour, for scale and expression.", draw: graph}]
+        - check:
+            l: Nature of Variance. Tick one.
+            cols: 1
+            o:
+              - Shadow over a neighbour for more than six Earth hours per Earth day
+              - Interference with a neighbour’s view of Earth
+              - "Underground expansion (attach Appendix F, Vol. V)"
+              - Launch facility (see also Form LRA-LAUNCH-1)
+              - Decorative moat
+              - More than two rovers visible from next door
+              - Enlargement of the Moon
+        - row: [{l: Section that says you may not, u: §, w: 2}, {l: Previous Variances refused, w: 2}, {l: Previous Variances assumed, w: 2}]
+        - row: [{l: "Shadow, if any", u: Earth hours per Earth day, w: 2}, {l: What will be in it, w: 3}]
+      - - part: Part B. The Board’s case
+        - row: [{l: Why the section is right in general, h: Applicants are asked to put this at its strongest., lines: 5}]
+        - part: Part C. Your case
+        - row: [{l: Why it is wrong in yours, h: Do not repeat field 11 with “but” in front of it., lines: 3}]
+        - table:
+            l: Neighbours affected
+            h: Nicknames only.
+            cols: [{h: Neighbour, w: 2}, {h: "Consulted?", w: 1.2}, {h: Expression when consulted, w: 4}]
+            rows: 4
+        - decl: I have not already done it.
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Already done, o: ["Yes", Clearly]}
+      - {l: Decision}
+      - {l: Reason, v: Declined to explain (§ 5.2.1)}
+
+  - id: LRA-CRATER-MOD-1
+    title: Application for Crater Modification
+    group: building
+    cite: ["3.5"]
+    kind: Application
+    blurb: For anyone about to alter a crater. A public comment sheet is attached, already considered.
+    how: "Approval is required before modification. The word “before” has caused difficulty. Minor: under 5% of volume. Major: full Board review and 14 Earth days of public comment. Filling in a crater entirely has no form, being prohibited."
+    fee: 20 OC (minor) or 150 OC (major)
+    sheets:
+      - - part: Part A. The crater
+        - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Present depth, u: metres}, {l: Proposed depth, u: metres}, {l: Volume affected, u: "%"}]
+        - check:
+            l: Class of modification
+            cols: 2
+            o: [Minor (under 5% of volume), Major (everything else), New crater, I am a launch provider]
+        - part: Part B. The rim
+        - row: [{l: "Rim profile, before", h: draw what is there, draw: rim}, {l: "Rim profile, after", h: draw what you will tell people you intended, draw: rim}]
+        - row: [{l: Method, o: [Hand, Rover, Upper stage], w: 3}, {l: "Is there already a hole?", o: ["No", "Yes", It was like that], w: 3}]
+        - row: [{l: Why the crater is not satisfactory as supplied, lines: 3}]
+        - decl: I have not begun.
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not your signature"}]
+      - - part: Part C. Public comment (major modifications only)
+        - text: Display this sheet on the crater rim for 14 Earth days. Neighbours may comment by nickname. All comments are considered. To save time, the consideration has been completed in advance.
+        - table:
+            l: Comments received
+            cols: [{h: "No.", w: 0.5, num: true}, {h: Nickname, w: 2}, {h: Comment, w: 5}, {h: Comment considered, w: 1.2, tick: true}]
+            rows: 10
+            tall: true
+        - row: [{l: Display began, h: UTC}, {l: Display ended, h: UTC}, {l: Comments removed by wind, v: None. There is no wind.}]
+    office:
+      - {l: Begun, o: ["Yes", "No"]}
+      - {l: Fee class, o: [20 OC, 150 OC]}
+      - {l: Heritage harmed}
+
+  - id: LRA-LAUNCH-1
+    title: Application for Launch Facility Designation
+    group: building
+    cite: ["3.3", "4.5"]
+    kind: Application
+    blurb: Asks what the structure is, what it looks like, and what it does if lit.
+    how: Required for any structure that could reasonably be interpreted as a launch facility. If you are not sure, a neighbour will be.
+    sheets:
+      - - part: Part A. The structure
+        - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: What the structure is, lines: 2}]
+        - row: [{l: What it looks like, h: Answer as a neighbour would., lines: 2}]
+        - row: [{l: What it does if lit, lines: 2}]
+        - check:
+            l: Interpretation. Tick the most reasonable.
+            cols: 1
+            o:
+              - It is a launch facility.
+              - It is a chimney.
+              - "It is a tall ornament. (Stop. See § 3.4.2, which allows 36 inches.)"
+              - A Variance is held (Form LRA-442).
+        - row: [{l: Height, u: metres}, {l: Direction of regolith on departure}]
+      - - part: Part B. The neighbourhood
+        - row: [{l: Neighbours within one kilometre, h: number}, {l: Neighbours expected to remain within one kilometre, h: number}]
+        - row: [{l: Side elevation, h: Mark the end that points up. Mark the end that must not., draw: elevation}]
+        - row: [{l: What you have told the neighbours it is, lines: 3}]
+        - decl: "I will not launch before designation, during designation, or by way of appeal."
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Reasonable interpretation, o: [Launch facility, Chimney]}
+      - {l: Interpreter}
+
+  - id: LRA-WRITE-1
+    title: Application for a Lunar Surface Expression Permit
+    group: building
+    cite: ["4.5"]
+    kind: Application
+    blurb: Twenty-four letter boxes. Permits issued to date are shown on the form.
+    how: Apply before writing. No permit has ever been issued. This should not discourage applications, which the Board enjoys reading.
+    sheets:
+      - - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Exact wording proposed, h: One letter per box. Capitals. If it does not fit it is a manifesto., draw: letters}]
+        - row: [{l: Letter height, u: metres, w: 1.4}, {l: Visible from, o: [Next door, Orbit, Earth], w: 2.2}, {l: Tool, o: [Broom, Rover, Boot], w: 2}]
+        - row: [{l: What you mean by it, lines: 2}]
+        - row: [{l: What the Board will think you mean by it, lines: 2}]
+        - check:
+            l: I confirm that the wording is not
+            cols: 2
+            o: [critical of the HOA, supportive of the Far Side, the message of 1975, one the Board has seen before]
+        - decl: "I did not write the others and have no information regarding them, or I do and will contact the Board."
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not a slogan"}]
+    office:
+      - {l: Permits issued to date, v: "0"}
+      - {l: Decision}
+      - {l: "Restoration cost, if already written", u: OC}
+
+  # ---------- Landing ----------
+  - id: LRA-AIR-001
+    title: Air Traffic Guidance
+    group: landing
+    cite: ["4.2", "1.2"]
+    kind: Guidance and tear-off slip
+    blurb: One permitted angle of descent, with every other angle labelled.
+    how: For pilots of anything between the surface and 50 kilometres. Above 50 kilometres this document does not apply, but you will be disapproved of (§ 1.2.3).
+    rev: "Rev. 7. Not for use in flight."
+    sheets:
+      - - part: Figure 1. The approach, seen from the side
+        - row: [{draw: descent}]
+        - text: Angles are measured from vertical. The figure is not to scale. The Moon is larger, and the neighbour closer.
+        - part: Definitions for pilots
+        - prose:
+            - h: Landing
+              p: [Arriving on the surface on purpose. A landing requires Form LRA-ARRIVE-1 no fewer than 24 Earth hours beforehand.]
+            - h: Emergency landing
+              p: ["Arriving on the surface for a reason. Exempt from notice, but not from Form LRA-EMERG-1 within 48 hours."]
+            - h: Hovering
+              p: [Neither of the above. The Board can see you.]
+            - h: Low-scatter thrust
+              p: ["As much thrust as is needed to land politely. If the property next door is now on your property, or the reverse, the setting was not low-scatter."]
+      - - part: Table 1. The descent, by altitude and by hour
+        - list:
+            - [Above 50 km, Outside the jurisdiction. The Board reserves the right to disapprove of what it sees up there.]
+            - [50 km, You are now in the neighbourhood. Conduct yourself accordingly.]
+            - [Approach, "12° to 15° from vertical. For any other angle, obtain Form LRA-NSA-1 first."]
+            - [500 m, Low-scatter thrust. This is where most friendships end.]
+            - [Surface, Do not scatter.]
+            - [Before 21:00 UTC, Be down.]
+            - [After 21:00 UTC, Too late. Forty oxygen credits. There is no exception for good reasons.]
+            - [06:00 UTC, Resume. Not 05:59.]
+        - cut: Detach here and return to the Board. Retain the upper part. Do not retain both.
+        - part: Acknowledgement slip
+        - row: [{l: Name or nickname, w: 3}, {l: "Craft (nickname)", w: 3}]
+        - row: [{l: Current altitude, h: "if other than zero, stop writing", u: km}, {l: Date, h: UTC}]
+        - check:
+            l: Present intentions
+            cols: 2
+            o: [I am landing., I am departing., "I am hovering, and can explain.", I am only passing.]
+        - row: [{l: "If hovering, the explanation", lines: 2}]
+        - decl: I have read this guidance and am not reading it during descent.
+    office:
+      - {l: Craft observed, o: ["Yes", Heard about]}
+
+  - id: LRA-ARRIVE-1
+    title: Pre-Arrival Notification
+    group: landing
+    cite: ["4.2"]
+    kind: Notification
+    blurb: Twenty-four hours’ notice of any landing, sleighs included.
+    how: "File no fewer than 24 Earth hours before landing. Land by 21:00 UTC or wait until 06:00. There is no exception for good reasons, so please do not list any."
+    sheets:
+      - - part: Part A. The craft
+        - row: [{l: Name or nickname of pilot, w: 3}, {l: "Craft (nickname)", w: 3}]
+        - row: [{l: "Landing pad, crater", w: 3}, {l: "Descent angle, from vertical", u: degrees, h: "12 to 15; otherwise Form LRA-NSA-1", w: 3}]
+        - check:
+            l: Declarations concerning the craft
+            cols: 1
+            o: [Thrust will be reduced to low-scatter below 500 metres., The craft is a rocket., The craft is a sleigh., "I have landed already. (Use Form LRA-EMERG-1, or an apology.)"]
+        - part: Part B. The notice
+        - row: [{l: Date and time of filing, h: UTC}, {l: Date and time of landing, h: UTC}, {l: Difference, u: hours, h: 24 or more}]
+        - row: [{l: Guests, h: number}, {l: Presents, h: number}, {l: Presents for the Board, h: number. Zero is an answer.}]
+        - row: [{l: Neighbours told in person, h: "nicknames. See § 4.9.1.", lines: 2}]
+        - decl: I commit to never landing without notice. (This is from the Oath, § 2.3.3. You have said it before.)
+        - row: [{l: Mark of pilot, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Hours’ notice given}
+      - {l: Reasons given}
+      - {l: Reasons that were good, v: Immaterial}
+
+  - id: LRA-NSA-1
+    title: Non-Standard Approach Waiver
+    group: landing
+    cite: ["4.2"]
+    kind: Waiver
+    blurb: For pilots with a preferred angle. A diagram is provided for them to draw it on.
+    how: Obtain before approaching. A waiver obtained during approach is a different matter, and a shorter one.
+    sheets:
+      - - row: [{l: Name or nickname of pilot, w: 3}, {l: "Craft (nickname)", w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: "Landing pad, crater", w: 3}, {l: "Proposed angle, from vertical", u: degrees, w: 3}]
+        - row: [{l: Draw the angle, h: One straight line from the pad to the edge. Curved approaches are not considered., draw: wedge}]
+        - row: [{l: What is wrong with 12° to 15°, lines: 2}]
+        - row: [{l: Neighbours beneath the approach, h: "nicknames, in the order in which they will notice", lines: 2}]
+        - check:
+            l: Character of the approach
+            cols: 2
+            o: [Steeper than standard, Shallower than standard, Sideways, "I was told it would be fine (by whom): ____________"]
+        - decl: The angle is deliberate.
+        - row: [{l: Mark of pilot, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Angle approved, u: °}
+      - {l: Angle observed, u: °}
+      - {l: Pilot spoken to, o: ["Yes", Shouted at]}
+
+  - id: LRA-EMERG-1
+    title: Post-Arrival Emergency Landing Report
+    group: landing
+    cite: ["4.2"]
+    kind: Report
+    blurb: Due within 48 hours of the emergency, or of your walking away from it.
+    how: Submit within 48 hours of landing. The Board understands that emergencies are stressful. The paperwork is still required. Do not give medical details.
+    sheets:
+      - - part: Part A. The landing
+        - row: [{l: Name or nickname of pilot, w: 3}, {l: "Craft (nickname, past tense if applicable)", w: 3}]
+        - row: [{l: Where you intended to land}, {l: Where you landed}, {l: Whose it was, h: nickname}]
+        - row: [{l: Time of landing, h: UTC}, {l: Time of this report, h: UTC}, {l: Hours between them, h: 48 or fewer}]
+        - check:
+            l: Cause
+            cols: 2
+            o: [Imminent systems failure, "Medical (tick only, no details)", Loss of fuel, {t: Party ended, s: not an emergency}]
+        - part: Part B. The regolith
+        - row: [{l: "Displaced, north", u: metres}, {l: "Displaced, south", u: metres}, {l: "Displaced, east", u: metres}, {l: "Displaced, west", u: metres}]
+        - row: [{l: "First words to the owner of the crater, as nearly as you can recall", h: Omit those directed at the craft., lines: 2}]
+        - row: [{l: What you would do differently, h: “Not land there” is assumed., lines: 2}]
+        - decl: "It was an emergency at the time, and not only in retrospect."
+        - row: [{l: Mark of pilot, h: steady handwriting is not required}]
+    office:
+      - {l: Landed after 21:00 UTC, o: [40 OC]}
+      - {l: Still shaking, v: "Noted. Not an exception."}
+
+  - id: LRA-ROVER-1
+    title: Vehicle Registration
+    group: landing
+    cite: ["4.6"]
+    kind: Registration
+    blurb: Registers a vehicle, or establishes that it is now a structure.
+    how: Register every rover, buggy, hopper or other surface vehicle. No more than two may be visible from a neighbouring property without Form LRA-442. A cover does not make a vehicle invisible. It makes it a structure.
+    sheets:
+      - - part: Part A. The vehicle
+        - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}]
+        - row: [{l: Vehicle type, o: [Rover, Buggy, Hopper, Other], w: 3}, {l: Vehicle nickname, w: 2}]
+        - row: [{l: Finish, h: "approved colours only, § 3.7.1", w: 3}, {l: Wheels, h: number still attached, w: 2}]
+        - part: Part B. Movement and visibility
+        - row: [{l: Date last moved, h: UTC, w: 2}, {l: Days since then, h: "30 or more: see Form LRA-300-STR", w: 3}]
+        - check:
+            l: Tense. Tick all that are honest.
+            cols: 1
+            o: [It moves., It has moved., It will move., {t: It was here when I arrived., s: do not register NASA’s}]
+        - row: [{l: Total vehicles, h: number}, {l: "Of these, visible from next door", h: number}, {l: "Of these, under a cover", h: "each cover is also a structure"}]
+        - row: [{l: Work remaining before it runs again, h: The Board has allowed one line per year., lines: 3}]
+        - decl: "I will not exceed 8 kilometres per hour within 100 metres of another property, and I was not only passing."
+        - row: [{l: Mark of keeper, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Finding, o: [Vehicle, Structure]}
+      - {l: Cover, v: Also a structure}
+
+  # ---------- Board ----------
+  - id: LRA-COMP-1
+    title: Statement of Neighbourly Concern
+    group: board
+    cite: ["6.7", "4.9"]
+    kind: Complaint
+    blurb: State the distance in metres. “Loads” is not a distance.
+    how: State the section, the date and any distance in metres. “Loads” is not a distance. The Surface Assessor will inspect your property during the same visit, being already in the area. Please consider mentioning it in person first (§ 4.9.1).
+    sheets:
+      - - part: Part A. The parties
+        - row: [{l: Name or nickname of complainant, w: 3}, {l: Your crater, w: 2}]
+        - row: [{l: "Resident complained of (nickname only)", w: 3}, {l: Section alleged, u: §, w: 2}]
+        - row: [{l: Date of the occurrence, h: UTC, w: 3}, {l: Distance, u: metres, h: to one decimal place, w: 2}]
+        - part: Part B. The concern
+        - row: [{l: What happened, h: "in order, without adjectives", lines: 5}]
+        - row: [{l: What it is really about, h: one line, lines: 1}]
+        - check:
+            l: Steps already taken
+            cols: 1
+            o: [I have mentioned it in person., "I have taken them a meal. (This is not an admission of liability, § 4.9.2.)", I wish to remain anonymous. (The name in field 1 will be used to record this.)]
+        - decl: "This complaint is true, is about dust if it says it is about dust, and has nothing to do with the events of 1976."
+        - row: [{l: Mark of complainant, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Regolith traced to, o: [Respondent, Complainant, Both]}
+      - {l: Complainant thanked for vigilance, o: [{t: "Yes", x: true}]}
+      - {l: Complainant fined, u: OC}
+
+  - id: LRA-GRIEVE-1
+    title: Complaint Concerning the Board
+    group: board
+    cite: ["5.7"]
+    kind: Complaint
+    blurb: Considered by a committee, then decided by the Board it is about.
+    how: File with the Grievance & Ethics Committee. Its findings are advisory, and are forwarded for final decision to the Board the findings concern.
+    sheets:
+      - - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: "Member concerned, by seat", o: [Chairperson, Deputy Director of Surface Standards, "Keeper of the Dust Drift Ledger (vacant; complaint will be held)", Director of Community Relations, Chief Albedo Officer, Treasurer, At-Large Member]}]
+        - row: [{l: What they did, h: What they did next need not be described. The Board was there., lines: 3}]
+        - row: [{l: What you expected instead, lines: 2}]
+        - row: [{l: Why you expected it, lines: 2}]
+        - check:
+            l: Circumstances
+            cols: 1
+            o: ["The complaint concerns the Deputy Director, who chairs this Committee.", The complaint concerns the outcome of a previous complaint., {t: I would like to withdraw this., s: warmly encouraged}]
+        - decl: I understand who will be reading this.
+        - row: [{l: Mark of complainant, h: "a drawing, initial or smudge; the Board will recognise it"}]
+    office:
+      - {l: Finding (advisory)}
+      - {l: Forwarded to, v: The Board}
+      - {l: Received by, v: The Board}
+      - {l: Decided by, v: The Board}
+
+  - id: LRA-REC-1
+    title: Request for Records
+    group: board
+    cite: ["5.7", "2.5"]
+    kind: Request
+    blurb: Half of this form is for withdrawing it.
+    how: Each request is assigned a ticket number and the status “Under Review”. There is no other status. A request may be withdrawn at any time. Residents are warmly encouraged.
+    sheets:
+      - - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Record requested, w: 1, lines: 1}, {l: Why you believe it exists, w: 1, lines: 1}]
+        - check:
+            l: Class of record
+            cols: 1
+            o:
+              - "Minutes (supplied in full, less any part in which something was decided)"
+              - "My own compliance record (for the Rebate, § 6.8)"
+              - Appendix H
+              - "Photographs from 1975 (which are, legally, in the record)"
+              - Other
+        - decl: I understand that keeping this request open may affect my Good Standing (§ 2.5.1).
+        - row: [{l: Mark of person requesting, h: "a drawing, initial or smudge; not your signature"}]
+        - slip:
+            h: Withdrawal slip
+            p: I withdraw this request.
+            s: "I was not encouraged to do so, except warmly."
+            m: Mark
+            d: Date of relief (UTC)
+    office:
+      - {l: Ticket number}
+      - {l: Status, v: Under Review}
+
+  - id: LRA-AMEND-1
+    title: Resident Amendment Petition
+    group: board
+    cite: ["8.1"]
+    kind: Petition
+    blurb: Room for 25 residents. The Board is not required to act on any of them.
+    how: "Requires 25 residents in Good Standing. The Board will consider the petition. It is not required to act on it, table it, or acknowledge it beyond the initial receipt."
+    sheets:
+      - - part: Part A. The proposal
+        - row: [{l: Nickname of lead petitioner, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Section to be amended, u: §, w: 2}, {l: Pages of the Charter read in preparation, w: 3}]
+        - row: [{l: Present wording, h: Copy it out. The Board finds that this resolves many petitions., lines: 3}]
+        - row: [{l: Proposed wording, lines: 3}]
+        - check:
+            l: Character of the amendment, by precedent (§ 8.1.3)
+            cols: 1
+            o: [It corrects a typographical error (see Revision 1)., It follows events (see Revision 2)., It is fallout (see Revisions 3 to 6)., It would make Revision 8 necessary.]
+        - row: [{l: What the Board will say, lines: 2}]
+        - row: [{l: Your reply, lines: 2}]
+        - decl: "Each petitioner has made one mark, and as themselves."
+      - - part: Part B. The petitioners
+        - table:
+            l: Twenty-five residents in Good Standing
+            h: Nicknames only. A mark is a drawing, initial or smudge; not a signature.
+            cols: [{h: "No.", w: 0.45, num: true}, {h: Nickname, w: 3}, {h: Crater, w: 2}, {h: Mark, w: 1.6}, {h: Good Standing (Board to check), w: 1.5, shade: true}]
+            rows: 25
+            compact: true
+    office:
+      - {l: Marks}
+      - {l: In Good Standing}
+      - {l: Initial receipt}
+      - {l: Further acknowledgement, strike: true}
+
+  - id: LRA-EXEMPT-1
+    title: Application for Exemption from a Mandatory Event
+    group: board
+    cite: ["7.2", "7.3"]
+    kind: Application
+    blurb: About three in ten are approved. “I forgot” is listed, for convenience, among the reasons that fail.
+    how: The Board approves approximately 30% of requests. Do not give medical details. “I forgot” is not a medical condition.
+    sheets:
+      - - row: [{l: Name or nickname, w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - check:
+            l: Event you do not wish to attend
+            cols: 2
+            o: [Crater Cleanup Crew, "Annual Reflectivity Audit (absence is consent to its findings)", Annual HOA Meeting, Full Moon Party]
+        - check:
+            l: Grounds
+            cols: 3
+            o: ["Medical (tick only)", Prior engagement, Other, {t: Shyness, s: not grounds}, {t: Being tired, s: not grounds}, {t: I forgot, s: not grounds}]
+        - row: [{l: Prior engagement, h: The Board will want it documented. Document it here., lines: 2}]
+        - row: [{l: "Who can confirm it, and why they are not attending either", h: nickname only, lines: 2}]
+        - row: [{l: What you would be doing at the event if you were there, h: The Board will arrange for somebody else to do it., lines: 2}]
+        - decl: I am sorry to miss it.
+        - row: [{l: Mark of applicant, h: "a drawing, initial or smudge; not a doctor’s"}]
+    office:
+      - {l: Decision (tick “Approved” on no more than three in ten), o: [Declined, Approved], w: 2}
+      - {l: Sorrow, o: [Accepted, Insufficient]}
+
+  # ---------- Issued ----------
+  - id: LRA-VIO-1
+    title: Violation Notice
+    group: issued
+    cite: ["6.3", "6.2"]
+    kind: Notice, Step 1 of 5
+    board: true
+    blurb: The first of five steps. Serve it on a friend who will enjoy it.
+    how: Serve on a friend. Serve only on someone who will enjoy it (§ 4.9). Complete in ink. The Board has always found ink more disappointed.
+    see: Prefer it typed? The Board’s letter office is at moonhoa.com/letter
+    sheets:
+      - - row: [{l: "Resident (nickname)", w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Tone of this notice, o: [Friendly Reminder, Second Notice, Final Friendly Reminder]}]
+        - check:
+            l: Violation observed, with standard fine (§ 6.2)
+            cols: 2
+            o: ["Dust drift, Tier 1 (20 OC)", Howling out of hours (25 OC), Unapproved ornament (30 OC), Albedo below 12% (40 OC), Late landing (40 OC), Inflatable Martian (100 OC), "General attitude problem (discretionary)", "Other, as described in field 5"]
+        - row: [{l: "Violation, in the Board’s words", h: the evidence goes in field 6, w: 3}, {l: Particulars, w: 3}]
+        - row: [{l: Charter section, u: §}, {l: "Distance, if dust", u: metres}, {l: Cure period, u: Earth days}]
+        - row: [{l: Remediation required, h: begin with a verb, lines: 3}]
+        - row: [{l: "Served by (nickname)", w: 2}, {l: "Mark of resident, or drawing of resident declining to make one", w: 3}]
+        - notice: Refusing this notice is a form of receiving it (§ 6.5.4).
+    office:
+      - {l: Next step, v: "Strongly Worded Letter, 3 to 21 Earth days"}
+      - {l: Appeal, v: "Tribunal, 14 Earth days"}
+      - {l: The wait, v: Adds to the effect}
+
+  - id: LRA-BLIGHT-1
+    title: Designation of Blight on the Collective Dignity of the Lunar Surface
+    group: issued
+    cite: ["3.1"]
+    kind: Designation
+    board: true
+    blurb: For properties below 8% albedo. “Just trying harder” is one of the approved remedies.
+    how: To the resident. Display this designation where it cannot be seen from Earth. Remediation is mandatory. Optimism is not remediation.
+    sheets:
+      - - row: [{l: "Resident designated (nickname)", w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Position on the scale, h: Mark the property with an arrow. It will be towards the left., draw: albedo}]
+        - row: [{l: Assessed albedo, u: "%", h: must be under 8}, {l: Shortfall against 12%, u: points}]
+        - row: [{l: Dark exterior fixtures noted, lines: 3}]
+        - row: [{l: Collective dignity lost, o: [Some, Much, Visible from Earth]}]
+        - check:
+            l: Remediation required (§ 3.1.4)
+            cols: 2
+            o: [Regolith grooming, "Approved reflective treatment (Appendix D)", Removal of dark fixtures, Just trying harder]
+        - row: [{l: "Served by (nickname)"}, {l: Mark of resident, h: not your signature}]
+        - decl: "I have received this and am, if anything, slightly paler."
+          dl: Acknowledgement by resident
+    office:
+      - {l: Re-inspection}
+      - {l: Dignity restored, o: ["Yes", In part]}
+
+  - id: LRA-LIEN-1
+    title: Notice of Lien on a Crater
+    group: issued
+    cite: ["6.5"]
+    kind: Notice
+    board: true
+    blurb: Follows the second letter. Records the weight of the paper.
+    how: "This lien attaches to the crater and not to its contents, except where the contents are regolith. It is denominated in Oxygen Credits and in nothing else."
+    sheets:
+      - - row: [{l: "Resident (nickname)", w: 3}, {l: Crater, w: 2}, {l: Date, h: UTC, w: 1.5}]
+        - row: [{l: Balance, u: OC, h: Oxygen Credits only. Nothing is payable., w: 3}, {l: What it was originally for, w: 3}]
+        - row: [{l: Date of first letter}, {l: Date of second letter, h: on heavier paper}, {l: Weight of paper, u: g/m²}]
+        - row: [{l: Resident’s remarks on the paper, h: The Board would like to know., lines: 3}]
+        - check:
+            l: The lien extends to
+            cols: 2
+            o: [The rim, The floor, The shadow, The view of Earth]
+        - notice: "The next step is foreclosure, which has been completed exactly zero times. The Board’s confidence is undiminished."
+        - notice: "Oxygen may be reduced but will never be cut off. The Board wishes you to remain alive and reachable."
+        - row: [{l: "Issued by (nickname)"}, {l: "Mark of the crater, taken as a rubbing", space: 0.6}]
+    office:
+      - {l: Crater present, o: ["Yes", "No"]}
+      - {l: Resident reachable, o: ["Yes", "No", Deemed (§ 6.5.4)], w: 1.5}
+
+  - id: LRA-DECLINE-001
+    title: Notice That the Request Has Been Considered
+    group: issued
+    cite: ["4.3"]
+    kind: Notice
+    board: true
+    blurb: Complete on arrival. The Board’s only response to Lunar Standard Time.
+    how: This form is complete on arrival. No action by the resident will affect it.
+    sheets:
+      - - row: [{l: "Resident (nickname)", w: 3}, {l: "Issued by (nickname)", w: 3}]
+        - row: [{l: Date request received, h: UTC}, {l: Date request declined, h: UTC. May be earlier.}]
+        - row: [{l: "The request, in the resident’s own words", lines: 3}]
+        - row: [{l: "The request, in the Board’s words", h: "shorter", lines: 1}]
+        - check:
+            l: Request declined
+            cols: 1
+            o: [Lunar Standard Time, Any other time, An extension of time, A reason, {t: This one, x: true}]
+        - notice: "The Board has considered your request. This is the Board’s response."
+          big: true
+        - row: [{l: Space for the resident’s reply, h: This space will not be read., lines: 2}]
+    office:
+      - {l: Considered, o: [{t: "Yes", x: true}]}
+      - {l: Reconsidered, v: See “Considered”}
+
+  - id: LRA-404
+    title: Notice of Unregistered Property
+    group: issued
+    cite: []
+    kind: Notice
+    blurb: For arrivals at a page, crater or structure that is not there. The Charter does not mention it either.
+    how: Complete this form if you have arrived at a page, crater or structure that is not there. If the form is not there either, wait.
+    sheets:
+      - - row: [{l: Name or nickname, w: 3}, {l: Date, h: UTC, w: 2}]
+        - row: [{l: What you were looking for, lines: 2}]
+        - row: [{l: What you found, lines: 2}]
+        - row: [{l: Where you believe it was, h: "sketch, from memory", draw: graph}]
+        - row: [{l: Who else remembers it, h: nicknames only, lines: 1}]
+        - check:
+            l: Explanation. The Board suggests the second.
+            cols: 1
+            o: [It does not exist., It was built without a permit and has been removed., It was the swimming pool. (File separately with the front office.)]
+        - decl: I did not move it.
+        - row: [{l: Mark of person lost, h: "a drawing, initial or smudge; not your signature"}]
+    office:
+      - {l: Property located, o: [{t: "No", x: true}]}
+      - {l: Property registered, o: [{t: "No", x: true}]}
+      - {l: Resident reassured, v: Not applicable}

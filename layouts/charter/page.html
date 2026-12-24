@@ -1,11 +1,21 @@
 {{ define "main" }}
 <div class="narrow">
   <section>
-    <p class="eyebrow">LRA-CHARTER-1973-REV.7 · Volume I of XII</p>
+    <p class="eyebrow">LRA-CHARTER-1973-REV.7 · Volume {{ .Params.volume | default "I" }} of XII</p>
     <h1>{{ .Title }}</h1>
-    <div class="actions no-print"><a class="btn" href="/lunar-residential-charter.pdf">Download the PDF</a></div>
-    <details class="card toc"><summary>Table of contents</summary>{{ .TableOfContents }}</details>
+    {{ with .Params.pdf }}<div class="actions no-print"><a class="btn" href="{{ . }}">{{ $.Params.pdfLabel | default "Download the PDF" }}</a></div>{{ end }}
+    {{ if .Fragments.Identifiers }}<details class="card toc"><summary>Table of contents</summary>{{ .TableOfContents }}</details>{{ end }}
   </section>
   <div class="prose" style="margin-top:24px">{{ .Content }}</div>
+  <nav class="volumes no-print" aria-label="Volumes of the Charter">
+    <h2>The remaining volumes</h2>
+    <p>Residents are required to read all twelve.</p>
+    <ul>
+      <li>{{ if eq .RelPermalink "/charter/" }}<strong>Volume I: The Charter</strong> (you are here){{ else }}<a href="/charter/">Volume I: The Charter</a>{{ end }}</li>
+      {{- range sort (where site.RegularPages "Section" "volumes") "Weight" }}
+      <li>{{ if eq .RelPermalink $.RelPermalink }}<strong>Volume {{ .Params.volume }}: {{ .Title }}</strong> (you are here){{ else }}<a href="{{ .RelPermalink }}">Volume {{ .Params.volume }}: {{ .Title }}</a>{{ end }}</li>
+      {{- end }}
+    </ul>
+  </nav>
 </div>
 {{ end }}

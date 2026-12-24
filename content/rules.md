@@ -24,8 +24,11 @@ A courtesy summary. Where it differs from the [Charter](/charter/), the Charter 
 | Violation | Fine |
 |---|---|
 | Dust drift, Tier 1 | 20 OC |
+| Dust drift, Tier 2 | 60 OC |
+| Dust drift, Tier 3 (a Dust Event) | 200 OC |
 | Albedo non-compliance | 40 OC |
 | Unauthorised late landing | 40 OC |
+| Unlicensed structure | 80 OC |
 | Howling outside permitted hours | 25 OC |
 | Unapproved lawn ornament | 30 OC |
 | Inflatable Martian, any size | 100 OC |

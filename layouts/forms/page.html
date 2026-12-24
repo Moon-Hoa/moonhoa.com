@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{- $css := resources.Get "css/forms.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{- $data := hugo.Data.forms }}
+{{- /* Section number to anchor, read from the Charter's own headings so that a reworded heading cannot break a link. */}}
+{{- $anchors := dict }}
+{{- $charter := site.GetPage "/charter" }}
+{{- with $charter }}{{ range $id, $h := .Fragments.HeadingsMap }}
+  {{- with findRESubmatch `^§\s*(\d+\.\d+)\b` $h.Title 1 }}{{ $anchors = merge $anchors (dict (index . 0 1) $id) }}{{ end }}
+{{- end }}{{ end }}
+<section>
+  <p class="eyebrow">Document Processing Centre · Volume VI, excerpt</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede">The {{ len $data.forms }} forms a resident is most likely to need, or to be sent. Print, complete by hand, and keep. There is nowhere to file them.</p>
+</section>
+<aside class="card notice urgent" style="margin-top:24px" aria-label="Before you begin">
+  <p><strong>These forms are a parody.</strong> They are not real legal or official documents, no payment is ever due, and no one will process them. Use a nickname, and leave out anything personal. The Board has no use for it and would lose it.</p>
+</aside>
+{{- range $g := $data.groups }}
+<section class="form-group" aria-labelledby="{{ .id }}">
+  <h2 id="{{ .id }}">{{ .title }}</h2>
+  <p>{{ .note }}</p>
+  <ul class="register">
+    {{- range where $data.forms "group" .id }}
+    {{- $pages := len .sheets }}
+    <li id="{{ .id | lower }}">
+      <span class="no">{{ .id }}</span>
+      <div>
+        <h3>{{ .title }}</h3>
+        <p>{{ .blurb }}</p>
+        <p class="where">
+          {{- range $i, $s := .cite }}{{ if $i }}, {{ end }}<a href="{{ $charter.RelPermalink }}{{ with index $anchors $s }}#{{ . }}{{ end }}">Charter §&nbsp;{{ $s }}</a>{{ else }}Not mentioned in the Charter{{ end }} · {{ $pages }} {{ cond (eq $pages 1) "page" "pages" }}</p>
+      </div>
+      <a class="btn ghost" href="/forms/{{ .id | lower }}.pdf" aria-label="Form {{ .id }}, {{ .title }} (PDF, {{ $pages }} {{ cond (eq $pages 1) "page" "pages" }})">PDF</a>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+<section class="card form-notes" aria-labelledby="notes">
+  <h2 id="notes">Notes to the Schedule</h2>
+  <ul>
+    <li>Forms LRA-447 through LRA-502 are reserved for future use. Residents are asked not to speculate.</li>
+    <li>The registration form for companion organisms has been in progress since 1976 and remains unavailable. Registration remains compulsory (§&nbsp;4.7.2).</li>
+    <li>Where a form asks for a mark, a drawing, initial or smudge is sufficient. Please do not sign anything.</li>
+    <li>Residents who would rather not write by hand may have a <a href="/letter/">Strongly Worded Letter</a> or a <a href="/certificate/">Certificate of Residency</a> prepared for them.</li>
+    <li>The Document Processing Centre has one submission window. Its hours are posted on the door and have not been updated since 1975 (§&nbsp;7.1).</li>
+  </ul>
+</section>
+{{ end }}

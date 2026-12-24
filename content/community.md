@@ -6,10 +6,11 @@ description: "Amenities and mandatory events for residents of the Moon HOA."
 
 | Event | When | Notes |
 |---|---|---|
-| Board Meeting | First Saturday of each month, 14:00 UTC | Opinions will be noted and not acted upon. Refreshments are tepid. |
+| Board Meeting | First Saturday of each month, 14:00 UTC | Not mandatory. Absence is noted. Opinions will be noted and not acted upon. Refreshments are tepid. |
 | Crater Cleanup Crew | Monthly, date announced with variable notice | Bring your own broom. No broom-sharing. This policy is final. |
 | Full Moon Party | Annually, on a Saturday near a full Moon | Attendance required, including for introverts. |
 | Annual Reflectivity Audit | To be determined | Absence is treated as consent to our findings. |
+| Annual HOA Meeting | First Saturday of Q4 | Thirty seconds per resident. The Chairperson keeps time. |
 
 ## Amenities
 

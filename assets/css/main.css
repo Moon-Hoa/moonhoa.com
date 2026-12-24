@@ -130,3 +130,7 @@ nav{order:3;width:100%;justify-content:space-between;flex-wrap:nowrap;gap:8px}
 .invoice tfoot td{font-weight:700;color:var(--red)}
 .invoice td:last-child,.invoice th:last-child{overflow-wrap:normal}
 @media screen and (max-width:520px){.invoice th,.invoice td{padding:8px}}
+/* ---- Charter volumes ---- */
+.volumes{display:block;margin-top:56px;padding-top:24px;border-top:3px double var(--green);font-weight:400;font-size:1rem}
+.volumes ul{padding-left:22px;margin-top:12px}
+.volumes a{border:0;padding:0;color:var(--green);text-decoration:underline}
