@@ -1,0 +1,25 @@
+{{ define "main" }}
+<div class="hero">
+  <div>
+    <p class="eyebrow">Form LRA-COMP-1 · Statement of Neighbourly Concern</p>
+    <h1>{{ .Title }}</h1>
+    <p class="lede">You have seen something. The Board would like to have seen it first, but will accept a statement.</p>
+    <div class="actions"><a class="btn big" href="{{ .Params.form }}">File a Concern</a></div>
+    <p class="cta-note">Seven questions, three of them compulsory. No account or email address needed. Use nicknames only.</p>
+  </div>
+  <aside class="card">
+    <h2>What have they done?</h2>
+    <ul class="ticks">
+      {{- range slice "Let their dust drift" "Howled out of hours" "Sighed expressively" "Inflated a Martian" "Landed late" "Had a general attitude" }}
+      <li><a href="{{ $.Params.form }}">{{ . }}</a></li>
+      {{- end }}
+    </ul>
+    <p class="cta-note">“Other” is also accepted, and is read first.</p>
+  </aside>
+</div>
+<section class="card urgent-row">
+  <div><h2>If it cannot wait</h2><p>Skip the Board and serve them yourself. This is faster, and they will know it was you.</p></div>
+  <a class="btn ghost" href="/letter/">Send Them a Letter</a>
+</section>
+<div class="narrow"><div class="prose">{{ .Content }}</div></div>
+{{ end }}

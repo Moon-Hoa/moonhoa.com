@@ -174,3 +174,16 @@ form>*+*{margin-top:16px}
 .chips a[aria-current]{background:var(--green);color:#fff}
 .onward{border-top:3px double var(--green);padding-top:28px}
 .prose td a[href^="/forms/"]{white-space:nowrap}
+/* ---- Report a Neighbour (/report/) ---- */
+.btn.big{padding:16px 34px;font-size:1.15rem}
+.cta-note{margin-top:14px;font-size:.9rem;color:var(--muted)}
+.hero .card h2{font-size:1.15rem}
+.hero .card.status h2{font-size:1rem}
+.ticks{list-style:none;margin-top:10px}
+.ticks li{border-top:1px solid var(--line)}
+.ticks a{display:flex;justify-content:space-between;gap:10px;padding:9px 0;color:var(--ink);text-decoration:none;font-weight:500}
+.ticks a::after{content:"→" / "";color:var(--green)}
+.ticks a:hover{color:var(--green);text-decoration:underline}
+.urgent-row{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.urgent-row h2{font-size:1.15rem}
+@media (max-width:600px){.btn.big{width:100%;text-align:center}}
