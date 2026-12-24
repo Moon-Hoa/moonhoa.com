@@ -4,6 +4,7 @@ number: "2027-0101"
 date: 2026-12-24
 stamp: "Payment Due"
 urgent: true
+pinUntil: 2027-01-02
 description: "200 Oxygen Credits per resident, payable on 1 January. The Board has already noted your intentions."
 ---
 Annual HOA dues of **200 Oxygen Credits** are payable on **1 January 2027** (Charter §6.1.1). Your membership is automatic. So is the invoice, in the sense that this is it.

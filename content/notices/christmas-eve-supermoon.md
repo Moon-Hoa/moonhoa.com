@@ -4,6 +4,7 @@ number: "2026-1224"
 date: 2026-12-24
 stamp: "Urgent"
 urgent: true
+pinUntil: 2026-12-26
 description: "The Moon is currently too big, and one sleigh has not filed its paperwork."
 ---
 The Board has received 1,247 complaints, one per registered property, that the Moon is currently too big. It reached full at 01:28 UTC on 24 December and is the closest supermoon of 2026. No expansion was approved. No Form LRA-442 was filed. Earth residents are asked to stop encouraging it by looking.

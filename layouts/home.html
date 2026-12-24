@@ -20,7 +20,11 @@
 </div>
 
 {{ $notices := (where site.RegularPages "Section" "notices").ByDate.Reverse }}
-{{ $pinned := where $notices "Params.urgent" true }}
+{{/* A notice is pinned while urgent and, if it has pinUntil, before that date. */}}
+{{ $pinned := slice }}
+{{ range where $notices "Params.urgent" true }}
+  {{ if or (not .Params.pinUntil) (lt now (time.AsTime (.Params.pinUntil | default now))) }}{{ $pinned = $pinned | append . }}{{ end }}
+{{ end }}
 {{ range $i, $bulletin := $pinned }}
 <section{{ if eq $i 0 }} id="bulletin"{{ end }}>
   <p class="eyebrow">{{ if eq .Params.stamp "Urgent" }}Emergency bulletin{{ else }}Pinned notice{{ end }}</p>
@@ -33,7 +37,7 @@
   <p class="eyebrow">Recent enforcement activity</p>
   <h2>The Board has been busy</h2>
   <div class="grid">
-    {{- range first 6 (where $notices "Params.urgent" "!=" true) }}
+    {{- range first 6 (complement $pinned $notices) }}
     <a class="card tile" href="{{ .RelPermalink }}"><div class="meta"><span class="stamp">{{ .Params.stamp }}</span></div><h3>{{ .Title }}</h3><p>{{ .Description }}</p></a>
     {{- end }}
   </div>
