@@ -8,7 +8,7 @@
   <form class="card no-print" id="letter-form">
     <div><label for="to">Name of offending resident</label><input id="to" name="to" maxlength="40" autocomplete="off" placeholder="e.g. Dave"></div>
     <div><label for="crater">Crater of residence</label><select id="crater" name="crater">
-      {{- range slice "Tycho" "Copernicus" "Kepler" "Plato" "Aristarchus" "Clavius" "Grimaldi" "Gassendi" "Ptolemaeus" "Archimedes" }}<option>{{ . }}</option>{{ end }}</select></div>
+      {{- range hugo.Data.craters }}<option>{{ . }}</option>{{ end }}</select></div>
     <div><label for="v">Violation</label><select id="v" name="v">{{ range hugo.Data.violations }}<option value="{{ .id }}">{{ .label }}</option>{{ end }}</select></div>
     <div><label for="level">Tone</label><select id="level" name="level"><option value="0">Friendly Reminder</option><option value="1">Second Notice</option><option value="2">Final Friendly Reminder</option></select></div>
     <button class="btn" type="button" id="letter-share">Serve This Letter</button>
