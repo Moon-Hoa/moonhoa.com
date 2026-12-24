@@ -18,6 +18,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Check commit identity
+        run: |
+          others=$(git log --format='%ae%n%ce' | grep -vx 'board@moonhoa.com' | wc -l)
+          if [ "$others" -ne 0 ]; then
+            echo "Every commit must be authored and committed as board@moonhoa.com."
+            exit 1
+          fi
       - name: Install Hugo
         run: |
           base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"

@@ -21,4 +21,4 @@ hugo --minify && python3 scripts/check_site.py public
 | Look and feel | `assets/css/main.css`, `layouts/` |
 | Charter | `content/charter.md`, then regenerate `static/lunar-residential-charter.pdf` by printing `/charter/` to PDF |
 
-Every change goes through a pull request.
+Every change goes through a pull request. Commit as `Moon HOA Board <board@moonhoa.com>`. Once the checks pass, fast-forward `main` to the branch (`git push origin HEAD:main`). Do not use GitHub's merge button, which stamps a personal account on the commit.
