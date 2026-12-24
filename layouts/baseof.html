@@ -7,12 +7,17 @@
   {{- $desc := .Description | default site.Params.description }}
   <title>{{ $title }}</title>
   <meta name="description" content="{{ $desc }}">
+  {{- if .Params.violation }}
+  <meta name="robots" content="noindex">
+  {{- else }}
+  {{- /* Violation pages omit these: some apps follow them and drop the recipient from the link. */}}
   <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{- end }}
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ cond .IsHome site.Title .Title }}">
   <meta property="og:description" content="{{ $desc }}">
-  <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:image" content="{{ "og.png" | absURL }}">
+  <meta property="og:image" content="{{ partial "og-image.html" . }}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">

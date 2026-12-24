@@ -17,7 +17,7 @@ hugo --minify && python3 scripts/check_site.py public
 |---|---|
 | Publish a notice | add a file to `content/notices/` (`urgent: true` pins it to the home page) |
 | Rules, community, board pages | `content/*.md` |
-| Letter generator violations | `data/violations.yaml` |
+| Letter generator violations | `data/violations.yaml` (each gets a `/served/<id>/` share page and preview image at build time) |
 | Look and feel | `assets/css/main.css`, `layouts/` |
 | Charter | `content/charter.md`, then regenerate `static/lunar-residential-charter.pdf` by printing `/charter/` to PDF |
 

@@ -1,15 +1,15 @@
 {{ define "main" }}
 <section class="no-print">
   <p class="eyebrow">Form LRA-VIO-1</p>
-  <h1>{{ .Title }}</h1>
-  <p class="lede" id="letter-intro">Know someone who is not in compliance? Of course you do. Nothing you type here is stored or sent to us.</p>
+  <h1>{{ if .Params.violation }}A Strongly Worded Letter{{ else }}{{ .Title }}{{ end }}</h1>
+  <p class="lede" id="letter-intro">{{ if .Params.violation }}You have been served. You may read it below, or issue one of your own.{{ else }}Know someone who is not in compliance? Of course you do. Nothing you type here is stored or sent to us.{{ end }}</p>
 </section>
-<div class="letter-layout">
+<div class="letter-layout{{ if .Params.violation }} served{{ end }}">
   <form class="card no-print" id="letter-form">
     <div><label for="to">Name of offending resident</label><input id="to" name="to" maxlength="40" autocomplete="off" placeholder="e.g. Dave"></div>
     <div><label for="crater">Crater of residence</label><select id="crater" name="crater">
       {{- range hugo.Data.craters }}<option>{{ . }}</option>{{ end }}</select></div>
-    <div><label for="v">Violation</label><select id="v" name="v">{{ range hugo.Data.violations }}<option value="{{ .id }}">{{ .label }}</option>{{ end }}</select></div>
+    <div><label for="v">Violation</label><select id="v" name="v">{{ range hugo.Data.violations }}<option value="{{ .id }}"{{ if eq .id $.Params.violation }} selected{{ end }}>{{ .label }}</option>{{ end }}</select></div>
     <div><label for="level">Tone</label><select id="level" name="level"><option value="0">Friendly Reminder</option><option value="1">Second Notice</option><option value="2">Final Friendly Reminder</option></select></div>
     <button class="btn" type="button" id="letter-share">Serve This Letter</button>
     <button class="btn ghost" type="button" id="letter-image">Download as Image</button>

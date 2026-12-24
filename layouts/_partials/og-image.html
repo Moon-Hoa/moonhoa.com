@@ -1,0 +1,11 @@
+{{- /* Social preview URL. Violation pages get the name and fine drawn onto a base image at build time. */ -}}
+{{- $url := "og.png" | absURL -}}
+{{- with .Params.violation -}}
+  {{- range where hugo.Data.violations "id" . -}}
+    {{- $font := resources.Get "fonts/LibreCaslonText.ttf" -}}
+    {{- $label := images.Text .label (dict "font" $font "size" (cond (gt (len .label) 60) 48 64) "color" "#17212b" "x" 80 "y" 395 "aligny" "center" "linespacing" 8) -}}
+    {{- $fine := images.Text (printf "Assessed fine: %s" .fine) (dict "font" $font "size" 36 "color" "#a93220" "x" 80 "y" 492 "linespacing" 4) -}}
+    {{- $url = (resources.Get "og/served-base.png" | images.Filter $label $fine).Permalink -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

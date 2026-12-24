@@ -1,0 +1,12 @@
+{{/* One share page per violation, so each link gets its own preview. Uses the letter layout; kept out of all page lists and the sitemap. */}}
+{{ range hugo.Data.violations }}
+  {{ if findRE `[^a-z0-9_-]` .id }}{{ errorf "violation id %q must be URL-safe: a-z, 0-9, - or _" .id }}{{ end }}
+  {{ $.AddPage (dict
+    "path" .id
+    "title" (printf "You have been served: %s" .label)
+    "type" "letter"
+    "params" (dict "violation" .id)
+    "description" (printf "A Moon Homeowners Association violation notice. %s, Charter %s. Assessed fine: %s. A parody." .label .section .fine)
+    "build" (dict "list" "never" "render" "always")
+  ) }}
+{{ end }}

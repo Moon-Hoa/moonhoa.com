@@ -9,7 +9,8 @@
   ];
 
   // Prefill from a shared link. Selects only accept values they already offer.
-  const params = new URLSearchParams(location.search);
+  // Links carry their details after "#", which browsers never send to a server; older links used "?".
+  const params = new URLSearchParams(location.hash.includes('=') ? location.hash.slice(1) : location.search);
   for (const el of form.querySelectorAll('input, select')) {
     const value = params.get(el.name);
     if (value === null) continue;
@@ -38,7 +39,11 @@
     };
     for (const [key, text] of Object.entries(letter)) $('l-' + key).textContent = text;
   };
-  const link = () => `${location.origin}/letter/?${new URLSearchParams(new FormData(form))}`;
+  // Each violation has its own page, so the link gets its own preview.
+  const link = () => {
+    const { v, ...rest } = Object.fromEntries(new FormData(form));
+    return `${location.origin}/served/${v}/#${new URLSearchParams(rest)}`;
+  };
 
   form.addEventListener('input', render);
   form.addEventListener('submit', (e) => e.preventDefault());
