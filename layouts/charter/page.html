@@ -16,6 +16,7 @@
       <li>{{ if eq .RelPermalink $.RelPermalink }}<strong>Volume {{ .Params.volume }}: {{ .Title }}</strong> (you are here){{ else }}<a href="{{ .RelPermalink }}">Volume {{ .Params.volume }}: {{ .Title }}</a>{{ end }}</li>
       {{- end }}
     </ul>
+    <p>See also the <a href="/forms/">Schedule of Forms</a>, which can be printed, and <a href="/appendix-q.pdf">Appendix Q</a>, which should not be.</p>
   </nav>
 </div>
 {{ end }}

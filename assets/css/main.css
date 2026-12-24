@@ -134,3 +134,4 @@ nav{order:3;width:100%;justify-content:space-between;flex-wrap:nowrap;gap:8px}
 .volumes{display:block;margin-top:56px;padding-top:24px;border-top:3px double var(--green);font-weight:400;font-size:1rem}
 .volumes ul{padding-left:22px;margin-top:12px}
 .volumes a{border:0;padding:0;color:var(--green);text-decoration:underline}
+.prose td a[href^="/forms/"]{white-space:nowrap}

@@ -23,5 +23,8 @@ hugo --minify && python3 scripts/check_site.py public
 | Notice for a later day | give it a future `date`; the nightly rebuild publishes it |
 | Look and feel | `assets/css/main.css`, `layouts/` |
 | Charter | `content/charter.md`, then regenerate `static/lunar-residential-charter.pdf` by printing `/charter/` to PDF |
+| Charter Volumes II to XII | `content/volumes/` |
+| Printable forms | `data/forms.yaml`, then `scripts/forms/build.py`; listed at `/forms/` |
+| Appendix Q (847 pages) | `scripts/appendix-q/build.py` |
 
 Every change goes through a pull request. Commit as `Moon HOA Board <board@moonhoa.com>`. Once the checks pass, fast-forward `main` to the branch (`git push origin HEAD:main`). Do not use GitHub's merge button, which stamps a personal account on the commit.
