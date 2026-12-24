@@ -2,9 +2,11 @@
 <header class="site-header"><div class="wrap">
   <a class="brand" href="/">{{ partial "seal.html" . }}<span><strong>Moon Homeowners Association</strong><small>{{ site.Params.motto }}</small></span></a>
   <nav aria-label="Main">
-    {{- range site.Menus.main }}
-    <a href="{{ .URL }}"{{ if hasPrefix $.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{- range $item := site.Menus.main }}
+    <a href="{{ .URL }}"{{ if hasPrefix $.RelPermalink .URL }} aria-current="page"{{ end }}>
+      {{- with .Params.short }}<span class="long">{{ $item.Name }}</span><span class="short">{{ . }}</span>{{ else }}{{ .Name }}{{ end -}}
+    </a>
     {{- end }}
-    <a class="btn" href="/letter/">Issue a Letter</a>
   </nav>
+  <a class="btn cta" href="/letter/"><span class="long">Issue a Letter</span><span class="short">Letter</span></a>
 </div></header>

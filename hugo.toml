@@ -21,6 +21,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
   name = "Rules & Fines"
   pageRef = "/rules"
   weight = 2
+  [menus.main.params]
+    short = "Rules"
 [[menus.main]]
   name = "Community"
   pageRef = "/community"
@@ -33,3 +35,5 @@ disableKinds = ["taxonomy", "term", "RSS"]
   name = "The Board"
   pageRef = "/board"
   weight = 5
+  [menus.main.params]
+    short = "Board"
