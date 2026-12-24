@@ -12,6 +12,10 @@ description: "Amenities and mandatory events for residents of the Moon HOA."
 | Annual Reflectivity Audit | To be determined | Absence is treated as consent to our findings. |
 | Annual HOA Meeting | First Saturday of Q4 | Thirty seconds per resident. The Chairperson keeps time. |
 
+## Concerns about a neighbour
+
+Residents who have seen something may [report a neighbour](/report/). The Surface Assessor will inspect both properties.
+
 ## Amenities
 
 ### Zero-Gravity Swimming Pool
