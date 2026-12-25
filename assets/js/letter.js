@@ -17,8 +17,10 @@
     if (el.tagName === 'INPUT') el.value = value.slice(0, el.maxLength);
     else if ([...el.options].some((o) => o.value === value)) el.value = value;
   }
-  if (params.has('to')) document.querySelector('.letter-layout').classList.add('served');
-  if (params.has('to')) $('letter-intro').textContent = 'You have been served. You may read it below, or issue one of your own.';
+  // "draft" marks a letter begun on the dues or certificate page: filled in, but still to be sent.
+  const served = params.has('to') && !params.has('draft');
+  if (served) document.querySelector('.letter-layout').classList.add('served');
+  if (served) $('letter-intro').textContent = 'You have been served. You may read it below, or issue one of your own.';
 
   let letter;
   const render = () => {

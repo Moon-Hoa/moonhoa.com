@@ -42,6 +42,7 @@
       terms: `${c.terms} ${pending}`,
     };
     for (const [key, text] of Object.entries(cert)) $('c-' + key).textContent = text;
+    $('next-letter').href = `/letter/#${new URLSearchParams({ crater: crater.value })}`;
   };
 
   // 1080x1350 portrait, sized for social posts.

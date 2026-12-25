@@ -26,8 +26,14 @@
     if (el.tagName === 'INPUT') el.value = value.slice(0, el.maxLength);
     else if ([...el.options].some((o) => o.value === value)) el.value = value;
   }
-  if (params.has('to')) document.querySelector('.letter-layout').classList.add('served');
-  if (params.has('to')) $('dues-intro').textContent = 'A dues notice has been forwarded to you. It is a parody, and it is also due. You may pass it on.';
+  const received = params.has('to');
+  if (received) {
+    document.querySelector('.letter-layout').classList.add('served');
+    $('dues-intro').textContent = 'A dues notice has been forwarded to you. It is a parody, and it is also due. You may pass it on.';
+    $('next-title').textContent = 'You are not the only one';
+    $('next-text').textContent = 'Somebody else is behind as well. The Board accepts names.';
+    $('next-letter').textContent = 'Serve Somebody Else';
+  }
 
   let notice;
   const render = () => {
@@ -49,6 +55,14 @@
       remark: c.remark,
     };
     for (const [key, text] of Object.entries(notice)) $('d-' + key).textContent = text;
+
+    // The letter picks up where the notice leaves off. Whoever received the notice starts a fresh one.
+    const next = new URLSearchParams({ v: ['none', 'pool'].includes(extra.value) ? 'dues' : extra.value });
+    if (!received) {
+      next.set('crater', crater.value);
+      if (to.value.trim()) { next.set('to', to.value.trim()); next.set('draft', '1'); }
+    }
+    $('next-letter').href = `/letter/#${next}`;
   };
 
   // 1080x1350 portrait, sized for social posts.
