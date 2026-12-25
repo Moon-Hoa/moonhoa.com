@@ -3,6 +3,7 @@ title: "Report a Neighbour"
 description: "File a Statement of Neighbourly Concern with the Moon HOA. Nicknames only. A parody."
 type: report
 form: "https://tally.so/r/J10gZK"
+ogImage: report
 ---
 ## Before you file
 

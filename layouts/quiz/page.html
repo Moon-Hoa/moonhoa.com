@@ -1,0 +1,45 @@
+{{ define "main" }}
+<div class="narrow">
+  <section class="no-print">
+    <p class="eyebrow">Supplement to the Welcome Packet</p>
+    <h1>{{ .Title }}</h1>
+    <p class="lede" id="quiz-intro">Five questions, set by the Board, which also holds the answers. The pass mark is six.</p>
+    <p class="meta">A parody. Your answers stay in your browser. A share link carries only the name you type and your score.</p>
+  </section>
+  <form class="no-print" id="quiz-form">
+    {{- range $i, $q := hugo.Data.quiz }}
+    <fieldset class="card question">
+      <legend>{{ add $i 1 }}. {{ $q.ask }}</legend>
+      {{- range $j, $a := $q.answers }}
+      <label><input type="radio" name="q{{ $i }}" value="{{ $j }}" required{{ if $a.right }} data-right{{ end }} data-remark="{{ $a.remark }}"> {{ $a.text }}</label>
+      {{- end }}
+      <p class="remark" hidden></p>
+    </fieldset>
+    {{- end }}
+    <div class="actions"><button class="btn big" type="submit">Submit to the Board</button></div>
+  </form>
+</div>
+<section id="result" hidden tabindex="-1" aria-label="Your result">
+  <div class="letter-layout served" style="margin-top:0">
+    <form class="card no-print" id="result-form">
+      <div><label for="resident">Name of candidate</label><input id="resident" name="resident" maxlength="40" autocomplete="off" placeholder="e.g. Dave"></div>
+      {{ partial "share.html" "Share This Result" }}
+    </form>
+    <article class="card certificate" id="paper">
+      {{ partial "seal.html" . }}
+      <p class="eyebrow">Moon Homeowners Association</p>
+      <h2>New Resident Quiz: Result</h2>
+      <p class="cert-name" id="r-name"></p>
+      <p><strong><span id="r-score"></span> out of 5</strong><br>Pass mark: 6</p>
+      <p><span class="stamp">Failed</span></p>
+      <p id="r-verdict"></p>
+      <p class="cert-terms">You may sit the quiz again. The pass mark will be reviewed first. Your residency is automatic and is not affected, which several candidates have asked about.</p>
+      <p class="cert-parody">PARODY. Not a real examination or qualification. moonhoa.com</p>
+    </article>
+  </div>
+  <div class="actions no-print"><a class="btn ghost" href="/quiz/" id="again">Sit the Quiz</a><a class="btn ghost" href="/letter/">Serve Somebody Who Would Do Worse</a></div>
+</section>
+{{ end }}
+{{ define "scripts" }}
+{{ partial "scripts.html" (slice "share" "quiz") }}
+{{ end }}

@@ -20,7 +20,15 @@
   // "draft" marks a letter begun on the dues or certificate page: filled in, but still to be sent.
   const served = params.has('to') && !params.has('draft');
   if (served) document.querySelector('.letter-layout').classList.add('served');
+  if (served) $('reply').hidden = false;
   if (served) $('letter-intro').textContent = 'You have been served. You may read it below, or issue one of your own.';
+
+  // The replies concern the letter as it arrived, whatever is typed into the form afterwards.
+  const { to, crater: home, v: charge } = form.elements;
+  $('serve-back').href = `/letter/#${new URLSearchParams({ v: charge.value })}`;
+  $('file-appeal').href = `/appeal/#${new URLSearchParams({ ...(to.value.trim() && { resident: to.value.trim() }), crater: home.value, v: charge.value, draft: 1 })}`;
+  // Older letters live on /letter/ itself, where a new "#" alone would not reload the page.
+  addEventListener('hashchange', () => location.reload());
 
   let letter;
   const render = () => {

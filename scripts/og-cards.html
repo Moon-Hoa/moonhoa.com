@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <!-- Source of static/og/*.png, the link previews for the generator pages. To regenerate, screenshot
-     og-cards.html?card=letter (and certificate, dues) at 1200x630 and save as static/og/<card>.png. -->
+     og-cards.html?card=letter (and each other name in the list below) at 1200x630 and save as static/og/<card>.png.
+     "page" has no title: save it as assets/og/page-base.png; og-image.html draws each page's title on it. -->
 <meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -25,6 +26,12 @@ const cards = {
   letter: ['Office of Surface Standards', 'Friendly reminder', 'Someone you know is not in compliance.', 'Serve them a Strongly Worded Letter. Choose the resident, the violation and the tone.', 'A parody · moonhoa.com/letter'],
   certificate: ['Office of the Register', 'Under review', 'Certificate of Residency', 'Residency of the Moon is automatic. Paperwork confirming it is a courtesy.', 'A parody. Not a real document · moonhoa.com/certificate'],
   dues: ['Office of the Treasurer', 'Payment due', '2027 Dues Notice', '200 Oxygen Credits, due 1 January. There is no way to pay. This does not affect the deadline.', 'A parody. Nothing can be paid · moonhoa.com/dues'],
+  report: ['Office of Neighbourly Concern', 'Nicknames only', 'Report a Neighbour', 'State any distance in metres. “Loads” is not a distance.', 'A parody · moonhoa.com/report'],
+  forms: ['Document Processing Centre', 'One pamphlet', 'Schedule of Forms', 'Twenty-six forms to print and complete by hand. There is nowhere to file them.', 'A parody · moonhoa.com/forms'],
+  charter: ['LRA-CHARTER-1973-REV.7', 'Binding', 'The Lunar Residential Charter', 'Twelve volumes. You are deemed to have read all of them.', 'A parody · moonhoa.com/charter'],
+  appeal: ['The Tribunal', 'Dismissed', 'Your appeal has been decided.', 'Three members, four votes, and no need for you to attend.', 'A parody · moonhoa.com/appeal'],
+  quiz: ['Office of Community Relations', 'Failed', 'New Resident Quiz', 'Five questions. The pass mark is six.', 'A parody · moonhoa.com/quiz'],
+  page: ['Official resident portal', 'Public record', '', '', 'A parody · moonhoa.com'],
 };
 const card = cards[new URLSearchParams(location.search).get('card')];
 ['office', 'stamp', 'title', 'line', 'foot'].forEach((id, i) => { document.getElementById(id).textContent = card[i]; });

@@ -1,0 +1,26 @@
+# New Resident Quiz (/quiz/). One answer per question has "right: true". Nobody passes: the pass mark is six.
+- ask: "What is the minimum albedo for a residential property?"
+  answers:
+    - {text: "8%", remark: "Below this, an application is declined without appeal. It is not a target."}
+    - {text: "12%", right: true, remark: "Correct. This is the minimum. The Board would prefer higher (§3.1.1)."}
+    - {text: "Higher", remark: "This is the Board’s preferred albedo, and the Board was touched. It was not the question."}
+- ask: "How far may your dust travel in one lunar day before it is a violation?"
+  answers:
+    - {text: "0.3 metres", right: true, remark: "Correct (§3.2.2). The Board would like to know how you came to measure it."}
+    - {text: "3 metres", remark: "Beyond that is a Dust Event. You have described a very bad situation as if it were an allowance."}
+    - {text: "Loads", remark: "“Loads” is not a distance (§6.7.1)."}
+- ask: "Who is the Keeper of the Dust Drift Ledger?"
+  answers:
+    - {text: "The Chairperson", remark: "The Chairperson has two votes. She does not have two seats."}
+    - {text: "Nobody", right: true, remark: "Correct. The seat has been vacant since 1977. We would rather you had hesitated."}
+    - {text: "I would rather not say", remark: "Noted. Please remain where you are."}
+- ask: "Where is the community swimming pool?"
+  answers:
+    - {text: "Missing", right: true, remark: "Correct. The Board prefers “being located”."}
+    - {text: "14°N, 32°W", remark: "It was, in February. It has moved since."}
+    - {text: "I have it", remark: "A Compliance Officer is on the way. Please do not fill it."}
+- ask: "What is the best way to contact the Board?"
+  answers:
+    - {text: "By email", remark: "Email to the Board is routed to its spam folder. This is not a malfunction (§2.1.2)."}
+    - {text: "By form", right: true, remark: "Correct. You will not hear back."}
+    - {text: "By howling", remark: "Howling should be directed at the cosmos generally (§4.1.3). The Board is not the cosmos generally."}

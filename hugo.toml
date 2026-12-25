@@ -1,13 +1,18 @@
 baseURL = "https://moonhoa.com/"
 languageCode = "en-us"
 title = "Moon Homeowners Association"
-disableKinds = ["taxonomy", "term", "RSS"]
+disableKinds = ["taxonomy", "term"]
 
 [params]
   motto = "Order. Albedo. Compliance."
   description = "The official portal of the Moon Homeowners Association. A well-kept Moon is everyone's responsibility."
   # Date of the most recent unapproved crater (drives the home page counter).
   lastUnapprovedCrater = "2026-08-05"
+
+# Only the notices have a feed; content/notices/_index.md turns it on.
+[outputs]
+  home = ["html"]
+  section = ["html"]
 
 [markup.tableOfContents]
   startLevel = 2

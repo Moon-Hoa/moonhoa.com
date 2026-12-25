@@ -1,4 +1,4 @@
-// Share buttons for the letter, certificate and dues notice pages.
+// Share buttons for the letter, certificate, dues notice, appeal and quiz pages.
 // Each page calls moonShare({ text, link, draw, file }) and then update() whenever its document changes.
 window.moonShare = ({ text, link, draw, file }) => {
   const root = document.querySelector('.share');
@@ -64,4 +64,30 @@ window.moonShare = ({ text, link, draw, file }) => {
     clearTimeout(timer);
     if (sendsImages) timer = setTimeout(() => make().catch(() => {}), 400);
   };
+};
+
+// A blank 1080x1350 sheet headed like the Board's paper, for the share images. wrap() returns the next free line.
+window.moonPaper = (heading, sub) => {
+  const canvas = Object.assign(document.createElement('canvas'), { width: 1080, height: 1350 });
+  const x = canvas.getContext('2d');
+  const colors = { green: '#1f4d3a', ink: '#17212b', muted: '#59636d', red: '#a93220' };
+  const wrap = (str, left, y, width, size, { color = colors.ink, weight = 400, sans = false } = {}) => {
+    x.font = `${weight} ${size}px ${sans ? "'Public Sans', system-ui, sans-serif" : "'Libre Caslon Text', Georgia, serif"}`;
+    x.fillStyle = color;
+    let line = '';
+    for (const word of str.split(' ')) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && x.measureText(next).width > width) { x.fillText(line, left, y); y += size * 1.4; line = word; }
+      else line = next;
+    }
+    x.fillText(line, left, y, width);
+    return y + size * 1.4;
+  };
+  x.fillStyle = '#ffffff'; x.fillRect(0, 0, 1080, 1350);
+  x.save(); x.translate(540, 675); x.rotate(-0.5); x.globalAlpha = 0.07; x.textAlign = 'center';
+  x.fillStyle = colors.red; x.font = "700 250px 'Public Sans', system-ui, sans-serif"; x.fillText('PARODY', 0, 80, 1100); x.restore();
+  x.fillStyle = colors.green; x.fillRect(0, 0, 1080, 18); x.fillRect(80, 172, 920, 3); x.fillRect(80, 180, 920, 3);
+  wrap(heading, 80, 100, 920, 42, { color: colors.green, weight: 700 });
+  wrap(sub, 80, 146, 920, 26, { color: colors.muted });
+  return { canvas, x, wrap, colors };
 };

@@ -26,6 +26,10 @@
     <p class="fine-print">PARODY. Not a real legal notice, fine or demand for payment. moonhoa.com</p>
   </article>
 </div>
+<section class="card urgent-row no-print" id="reply"{{ if not .Params.violation }} hidden{{ end }}>
+  <div><h2>You have the right to reply</h2><p>You may serve somebody back, or appeal to the Tribunal, which is ready for you.</p></div>
+  <div class="actions"><a class="btn" id="serve-back" href="/letter/">Serve Them Back</a><a class="btn ghost" id="file-appeal" href="/appeal/">File an Appeal</a></div>
+</section>
 {{ end }}
 {{ define "scripts" }}
 <script type="application/json" id="violations">{{ hugo.Data.violations | jsonify | safeJS }}</script>

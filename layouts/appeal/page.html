@@ -1,0 +1,45 @@
+{{ define "main" }}
+<section class="no-print">
+  <p class="eyebrow">Form LRA-823 · Tribunal, Appeal to</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede" id="appeal-intro">Any resident may appeal (§5.4.1). The Tribunal has three members and four votes, and has saved time by deciding first.</p>
+  <p class="meta">A parody. Nothing you type here is stored or sent to us. A share link carries your entries in its address, so they travel wherever the link does.</p>
+</section>
+<div class="letter-layout">
+  <form class="card no-print" id="appeal-form">
+    <div><label for="resident">Name of appellant</label><input id="resident" name="resident" maxlength="40" autocomplete="off" placeholder="e.g. Dave"></div>
+    <div><label for="crater">Crater of residence</label><select id="crater" name="crater">
+      {{- range hugo.Data.craters }}<option>{{ . }}</option>{{ end }}</select></div>
+    <div><label for="v">Violation</label><select id="v" name="v">{{ range hugo.Data.violations }}<option value="{{ .id }}">{{ .label }}</option>{{ end }}</select></div>
+    <div><label for="grounds">Grounds of appeal</label><select id="grounds" name="grounds"><option value="innocent">I did not do it</option><option value="others">They do it too</option><option value="sorry">I am sorry</option><option value="minor">It was not that bad</option><option value="ironic">It was ironic</option><option value="unread">I have not read the Charter</option><option value="authority">You have no authority over the Moon</option></select></div>
+    {{ partial "share.html" "Share This Decision" }}
+  </form>
+  <article class="card certificate invoice" id="decision">
+    <div class="letterhead"><strong>Moon Homeowners Association<br><small>The Tribunal</small></strong><span id="a-meta"></span></div>
+    <p><span class="stamp">Appeal dismissed</span></p>
+    <h2>Decision of the Tribunal</h2>
+    <p id="a-matter"></p>
+    <table>
+      <tbody>
+        <tr><th scope="row">Violation</th><td id="a-violation"></td></tr>
+        <tr><th scope="row">Assessed fine</th><td id="a-fine"></td></tr>
+        <tr><th scope="row">Grounds of appeal</th><td id="a-grounds"></td></tr>
+        <tr><th scope="row">Votes for the appeal</th><td>0</td></tr>
+        <tr><th scope="row">Votes against</th><td>4, from three members (§5.4.6)</td></tr>
+      </tbody>
+    </table>
+    <p id="a-reason"></p>
+    <p><strong>The appeal is dismissed. The notice stands.</strong></p>
+    <p class="cert-terms">The Tribunal’s decisions are final (§5.4.4). It may take 60 Earth days to hear an appeal, and usually takes longer. This one was heard at once, because it had already been decided.</p>
+    <p class="cert-parody">PARODY. Not a real tribunal, ruling or fine. moonhoa.com</p>
+  </article>
+</div>
+<section class="card urgent-row no-print">
+  <div><h2>There is no further appeal</h2><p>There is, however, a letter. Whoever reported you must have done something.</p></div>
+  <a class="btn" id="next-letter" href="/letter/">Serve Them Back</a>
+</section>
+{{ end }}
+{{ define "scripts" }}
+<script type="application/json" id="violations">{{ hugo.Data.violations | jsonify | safeJS }}</script>
+{{ partial "scripts.html" (slice "share" "appeal") }}
+{{ end }}

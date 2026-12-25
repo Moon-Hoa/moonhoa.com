@@ -9,4 +9,14 @@
     {{- $url = (resources.Get "og/served-base.png" | images.Filter $label $fine).Permalink -}}
   {{- end -}}
 {{- end -}}
+{{- /* Everything else, home and 404 aside, gets its own title on a common card. */ -}}
+{{- if not (or .IsHome .Params.ogImage .Params.violation (eq .Kind "404")) -}}
+  {{- $font := resources.Get "fonts/LibreCaslonText.ttf" -}}
+  {{- $over := "Moon Homeowners Association" -}}
+  {{- with .Params.number }}{{ $over = printf "Notice No. %s" . }}{{ end -}}
+  {{- with .Params.volume }}{{ $over = printf "The Charter, Volume %s of XII" . }}{{ end -}}
+  {{- $small := images.Text $over (dict "font" $font "size" 34 "color" "#a93220" "x" 80 "y" 200) -}}
+  {{- $title := images.Text .Title (dict "font" $font "size" (cond (gt (len .Title) 45) 60 74) "color" "#17212b" "x" 80 "y" 262 "linespacing" 10) -}}
+  {{- $url = (resources.Get "og/page-base.png" | images.Filter $small $title).Permalink -}}
+{{- end -}}
 {{- return $url -}}

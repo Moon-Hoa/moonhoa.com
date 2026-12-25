@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="narrow">
-  <section><p class="eyebrow">Public record</p><h1>{{ .Title }}</h1><div class="lede">{{ .Content }}</div></section>
+  <section><p class="eyebrow">Public record</p><h1>{{ .Title }}</h1><div class="lede">{{ .Content }}</div>{{ with .OutputFormats.Get "rss" }}<p class="meta" style="margin-top:14px"><a href="{{ .RelPermalink }}">Subscribe by RSS</a> Notices will arrive whether or not you read them.</p>{{ end }}</section>
   <section class="stack">{{ range .Pages.ByDate.Reverse }}{{ partial "notice.html" . }}{{ end }}</section>
 </div>
 {{ end }}
