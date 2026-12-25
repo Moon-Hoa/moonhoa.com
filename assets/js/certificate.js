@@ -42,6 +42,9 @@
       terms: `${c.terms} ${pending}`,
     };
     for (const [key, text] of Object.entries(cert)) $('c-' + key).textContent = text;
+    const entry = { crater: crater.value, class: kind.selectedOptions[0].text, dust: position.selectedOptions[0].text };
+    if (resident.value.trim()) entry.resident = resident.value.trim();
+    $('register').search = new URLSearchParams(entry);
     $('next-letter').href = `/letter/#${new URLSearchParams({ crater: crater.value })}`;
   };
 

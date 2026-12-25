@@ -3,7 +3,7 @@
   <p class="eyebrow">Supplement to Form LRA-042-A</p>
   <h1>{{ .Title }}</h1>
   <p class="lede" id="cert-intro">Residency is automatic. Paperwork confirming it is a courtesy.</p>
-  <p class="meta">Nothing you type here is stored or sent anywhere by this page. A share link carries your entries in its address, so they travel wherever the link does.</p>
+  <p class="meta">Making a certificate stores and sends nothing. A share link carries your entries in its address, so they travel wherever the link does. Entering the Register, below, is separate and optional.</p>
 </section>
 <div class="letter-layout">
   <form class="card no-print" id="cert-form">
@@ -40,8 +40,12 @@
   </article>
 </div>
 <section class="card urgent-row no-print">
+  <div><h2>Enter the Register of Residents</h2><p>A certificate says you live here. The Register is where we write it down.</p><p class="meta">Optional. This opens a form with your entries filled in and sends them to Tally, which stores them for the Board. Use a nickname.</p></div>
+  <a class="btn" id="register" href="https://tally.so/r/Kp0y5D">Enter the Register</a>
+</section>
+<section class="card urgent-row no-print" style="margin-top:20px">
   <div><h2 id="next-title">Residents may complain</h2><p id="next-text">It is the main benefit of residency. Someone in your crater is not in compliance, and you know who.</p></div>
-  <a class="btn" id="next-letter" href="/letter/">Serve a Neighbour</a>
+  <a class="btn ghost" id="next-letter" href="/letter/">Serve a Neighbour</a>
 </section>
 {{ end }}
 {{ define "scripts" }}
