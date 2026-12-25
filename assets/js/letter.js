@@ -21,6 +21,7 @@
   const served = params.has('to') && !params.has('draft');
   if (served) document.querySelector('.letter-layout').classList.add('served');
   if (served) $('reply').hidden = false;
+  if (served) $('occasions')?.remove();
   if (served) $('letter-intro').textContent = 'You have been served. You may read it below, or issue one of your own.';
 
   // The replies concern the letter as it arrived, whatever is typed into the form afterwards.

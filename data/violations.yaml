@@ -178,3 +178,15 @@
   fine: "10 OC"
   finding: "you continued speaking at the Annual HOA Meeting after your thirty seconds had expired"
   remedy: "Sit down. The remainder of your point may be raised next year, from the beginning."
+- id: valentine
+  label: "Conspicuous affection"
+  section: "§4.1.2"
+  fine: "25 OC"
+  finding: "affection was produced on your property that could be perceived, received or intuited by an adjacent resident, who had not asked"
+  remedy: "Continue indoors. Flowers are permitted, being hydroponic plants and not companion organisms, however often they are spoken to."
+- id: eclipse
+  label: "Standing in the light"
+  section: "§3.3.3"
+  fine: "Under review"
+  finding: "you were observed standing between another resident and the light, and remained there after being looked at"
+  remedy: "Move. The Moon has been asked to do the same and has given a date."

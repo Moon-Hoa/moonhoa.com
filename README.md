@@ -18,6 +18,7 @@ hugo --minify && python3 scripts/check_site.py public
 | Publish a notice | add a file to `content/notices/` (`urgent: true` pins it to the home page; `pinUntil: YYYY-MM-DD` unpins it on that date) |
 | Rules, community, board pages | `content/*.md` |
 | Letter generator violations | `data/violations.yaml` (each gets a `/served/<id>/` share page and preview image at build time) |
+| Letter pages for an occasion (`/letter/valentine/`) | `content/occasions/`; `preset:` is the violation chosen |
 | Share buttons | `assets/js/share.js`, `layouts/_partials/share.html` (letter, certificate, dues, appeal and quiz pages) |
 | New Resident Quiz questions | `data/quiz.yaml` |
 | Appeal outcomes | `assets/js/appeal.js` |
